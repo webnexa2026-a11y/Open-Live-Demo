@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Light Lamp — Pranjal Katoch | Sacred Lore, Sadhana Guides & Readings</title>
+  <meta name="description" content="Illuminating India's forgotten sacred wisdom, Devi Sadhana guides, Chakra pocket books, and personal 1-on-1 Tarot & intuitive readings by Pranjal Katoch." />
+  
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#11100F',
+            sanctum: '#1A1715',
+            sanctumLight: '#231F1C',
+            parchment: '#F3ECE1',
+            sand: '#B5A898',
+            diya: '#D4A359',
+            diyaHover: '#E3B66E',
+            sindoor: '#A63429',
+            borderWarm: 'rgba(212, 163, 89, 0.18)',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            hindi: ['"Noto Sans Devanagari"', 'sans-serif'],
+          },
+          boxShadow: {
+            diya: '0 0 40px -10px rgba(212, 163, 89, 0.16)',
+            diyaStrong: '0 0 55px -8px rgba(212, 163, 89, 0.28)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #11100F;
+      color: #F3ECE1;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Subtle tactile paper grain overlay */
+    .grain-overlay {
+      background-image: radial-gradient(rgba(212, 163, 89, 0.04) 1px, transparent 0);
+      background-size: 28px 28px;
+    }
+
+    /* Ambient candle glow behind focal areas */
+    .candle-halo {
+      background: radial-gradient(circle at 50% 35%, rgba(212, 163, 89, 0.12) 0%, rgba(166, 52, 41, 0.05) 38%, rgba(17, 16, 15, 0) 70%);
+    }
+
+    /* Warm diya border glow on hover */
+    .sanctum-card {
+      background-color: #1A1715;
+      border: 1px solid rgba(212, 163, 89, 0.16);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+    .sanctum-card:hover {
+      border-color: rgba(212, 163, 89, 0.45);
+      box-shadow: 0 12px 40px -12px rgba(212, 163, 89, 0.18);
+      transform: translateY(-2px);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #11100F;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2E2924;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4A359;
+    }
+
+    /* Gentle flame flicker animation */
+    @keyframes flamePulse {
+      0%, 100% { opacity: 0.92; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+    .diya-flame {
+      animation: flamePulse 3.6s ease-in-out infinite;
+      transform-origin: center bottom;
+    }
+
+    /* Modal backdrop blur */
+    .modal-backdrop {
+      background-color: rgba(10, 9, 8, 0.84);
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="grain-overlay antialiased selection:bg-diya selection:text-obsidian">
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-borderWarm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Wordmark with Diya SVG -->
+      <a href="#" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-10 h-10 rounded-full bg-sanctum border border-diya/30 flex items-center justify-center group-hover:border-diya transition-colors">
+          <!-- Custom Diya & Flame SVG -->
+          <svg class="w-5 h-5 text-diya" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path class="diya-flame" d="M12 2.5C12 2.5 15.2 6.2 15.2 8.7C15.2 10.5 13.8 11.8 12 11.8C10.2 11.8 8.8 10.5 8.8 8.7C8.8 6.2 12 2.5 12 2.5Z" fill="#D4A359" fill-opacity="0.35"/>
+            <path d="M4 14.5C4 14.5 7.5 16 12 16C16.5 16 20 14.5 20 14.5C19.2 18.2 16 20.5 12 20.5C8 20.5 4.8 18.2 4 14.5Z" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M9 21.5H15" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif text-xl sm:text-2xl font-semibold tracking-wide text-parchment block leading-none">The Light Lamp</span>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-sand/80 block mt-1">Pranjal Katoch</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm text-sand">
+        <a href="#compass" class="hover:text-diya transition-colors">Seeking Compass</a>
+        <a href="#archive" class="hover:text-diya transition-colors">Sacred Archive</a>
+        <a href="#library" class="hover:text-diya transition-colors">Sadhana Library</a>
+        <a href="#readings" class="hover:text-diya transition-colors">Readings</a>
+        <a href="#about" class="hover:text-diya transition-colors">About</a>
+      </nav>
+
+      <!-- Primary CTA & Mobile Toggle -->
+      <div class="flex items-center gap-3">
+        <button onclick="openBookingModal('live')" class="px-4 sm:px-5 py-2.5 rounded-full bg-diya text-obsidian font-medium text-xs sm:text-sm tracking-wide hover:bg-diyaHover transition-all shadow-diya cursor-pointer">
+          Book a Session
+        </button>
+        <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-sanctum border border-borderWarm text-parchment">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-sanctum border-b border-borderWarm px-6 py-5 space-y-3 text-sm">
+      <a href="#compass" onclick="toggleMobileMenu()" class="block py-2 text-parchment hover:text-diya">Seeking Compass</a>
+      <a href="#archive" onclick="toggleMobileMenu()" class="block py-2 text-parchment hover:text-diya">Sacred Archive (Forgotten Goddesses)</a>
+      <a href="#library" onclick="toggleMobileMenu()" class="block py-2 text-parchment hover:text-diya">Sadhana Library & Books</a>
+      <a href="#readings" onclick="toggleMobileMenu()" class="block py-2 text-parchment hover:text-diya">1-on-1 Live & PDF Readings</a>
+      <a href="#about" onclick="toggleMobileMenu()" class="block py-2 text-parchment hover:text-diya">About Pranjal</a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 candle-halo border-b border-borderWarm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Editorial Copy -->
+        <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-sanctum border border-diya/25 text-xs tracking-[0.18em] uppercase text-diya">
+            <span class="w-1.5 h-1.5 rounded-full bg-sindoor"></span>
+            Devi Sadhak • Occultist • Author • Tarot
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium leading-[1.12] text-parchment">
+            Illuminating India’s <span class="italic text-diya">Forgotten Sacred Wisdom</span> &amp; Personal Practice
+          </h1>
+
+          <p class="text-sand text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            A quiet digital sanctum by <strong class="text-parchment font-medium">Pranjal Katoch</strong>—bridging grassroots research into forgotten goddesses, Mahavidyas, and Tantra with step-by-step Sadhana guides and deeply personal 1-on-1 readings.
+          </p>
+
+          <!-- Bilingual Subtitle / Ethos -->
+          <p class="font-hindi text-sm sm:text-base text-diya/90 border-l-2 border-sindoor pl-4 text-left max-w-xl mx-auto lg:mx-0">
+            “भारतीय आध्यात्मिकता, तंत्र, महाविद्याएँ और भूली-बिसरी देवियों की अनसुनी कथाओं को सरल और प्रामाणिक रूप में समझने का एक प्रयास।”
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <button onclick="openBookingModal('live')" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-diya text-obsidian font-semibold text-sm tracking-wide hover:bg-diyaHover transition-all shadow-diyaStrong cursor-pointer">
+              Book Your LIVE Session ✨
+            </button>
+            <a href="#library" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-sanctum border border-diya/35 text-parchment font-medium text-sm tracking-wide hover:border-diya hover:text-diya transition-all text-center">
+              Explore Sadhana Guides
+            </a>
+          </div>
+
+          <!-- Verified Social Anchors -->
+          <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs text-sand">
+            <a href="https://instagram.com/the_light_lamp_" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-diya transition-colors">
+              <span class="w-2 h-2 rounded-full bg-diya"></span>
+              Instagram <span class="text-parchment font-medium">@the_light_lamp_</span>
+            </a>
+            <a href="https://youtube.com/@TheLightLamp" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-diya transition-colors">
+              <span class="w-2 h-2 rounded-full bg-sindoor"></span>
+              YouTube <span class="text-parchment font-medium">@TheLightLamp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Sacred Visual Framing (Kolka & Candlelit Sanctuary Card) -->
+        <div class="lg:col-span-5">
+          <div class="relative max-w-md mx-auto">
+            <!-- Decorative Kolka-inspired outer frame -->
+            <div class="rounded-3xl bg-sanctum border border-diya/30 p-6 sm:p-8 shadow-diyaStrong relative overflow-hidden">
+              <!-- Subtle corner ornaments -->
+              <svg class="w-full h-16 text-diya/50 mb-4" viewBox="0 0 320 60" fill="none">
+                <path d="M20 30 Q90 30 120 30" stroke="currentColor" stroke-width="1"/>
+                <path d="M200 30 Q230 30 300 30" stroke="currentColor" stroke-width="1"/>
+                <!-- Kolka-inspired center bindu & petals -->
+                <circle cx="160" cy="30" r="4" fill="#A63429"/>
+                <circle cx="160" cy="30" r="10" stroke="#D4A359" stroke-width="1"/>
+                <path d="M160 12 C164 20, 164 24, 160 20 C156 24, 156 20, 160 12 Z" fill="#D4A359"/>
+                <path d="M160 48 C164 40, 164 36, 160 40 C156 36, 156 40, 160 48 Z" fill="#D4A359"/>
+                <path d="M136 30 C144 26, 148 26, 144 30 C148 34, 144 34, 136 30 Z" fill="#D4A359"/>
+                <path d="M184 30 C176 26, 172 26, 176 30 C172 34, 176 34, 184 30 Z" fill="#D4A359"/>
+              </svg>
+
+              <div class="text-center space-y-4">
+                <p class="font-serif italic text-2xl sm:text-3xl text-parchment leading-snug">
+                  “Not a guru or saint—just a seeker lighting a lamp to illuminate our forgotten roots.”
+                </p>
+                <p class="text-xs uppercase tracking-[0.2em] text-diya pt-2">
+                  Devi • Tantra • Tarot • Sacred Mysticism
+                </p>
+              </div>
+
+              <!-- Quick Access Mini Directory inside Sanctuary Card -->
+              <div class="mt-8 pt-6 border-t border-borderWarm grid grid-cols-3 gap-3 text-center">
+                <a href="#readings" class="p-3 rounded-2xl bg-obsidian/70 border border-borderWarm hover:border-diya/50 transition-colors">
+                  <span class="block font-serif text-lg text-diya">45 Min</span>
+                  <span class="text-[11px] text-sand">Live Session</span>
+                </a>
+                <a href="#library" class="p-3 rounded-2xl bg-obsidian/70 border border-borderWarm hover:border-diya/50 transition-colors">
+                  <span class="block font-serif text-lg text-diya">₹99</span>
+                  <span class="text-[11px] text-sand">Sadhana PDFs</span>
+                </a>
+                <a href="#library" class="p-3 rounded-2xl bg-obsidian/70 border border-borderWarm hover:border-diya/50 transition-colors">
+                  <span class="block font-serif text-lg text-diya">Book</span>
+                  <span class="text-[11px] text-sand">Chakra Guide</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE SEEKING COMPASS ==================== -->
+  <section id="compass" class="py-16 sm:py-24 border-b border-borderWarm">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.22em] text-diya font-medium">The Seeking Compass</span>
+        <h2 class="font-serif text-3xl sm:text-4xl text-parchment mt-2">What Brings You to the Lamp Today?</h2>
+        <p class="text-sand text-sm sm:text-base mt-3">
+          Select what your journey is calling for right now, and we will guide you directly to the right offering.
+        </p>
+      </div>
+
+      <!-- 3 Interactive Intent Pathways -->
+      <div class="grid md:grid-cols-3 gap-5">
+        <button onclick="selectCompassPath('live')" id="compass-btn-live" class="compass-btn sanctum-card rounded-2xl p-6 text-left cursor-pointer border-diya/50 ring-1 ring-diya/30">
+          <div class="w-10 h-10 rounded-full bg-sindoor/20 border border-sindoor/40 flex items-center justify-center text-diya mb-4">
+            💫
+          </div>
+          <h3 class="font-serif text-2xl text-parchment mb-2">Deep 1-on-1 Personal Guidance</h3>
+          <p class="text-sand text-sm leading-relaxed">
+            I have multiple life questions, karmic blocks, or energy patterns I want to explore live with Pranjal.
+          </p>
+        </button>
+
+        <button onclick="selectCompassPath('pdf')" id="compass-btn-pdf" class="compass-btn sanctum-card rounded-2xl p-6 text-left cursor-pointer">
+          <div class="w-10 h-10 rounded-full bg-diya/15 border border-diya/30 flex items-center justify-center text-diya mb-4">
+            📜
+          </div>
+          <h3 class="font-serif text-2xl text-parchment mb-2">Written Clarity &amp; Palm Analysis</h3>
+          <p class="text-sand text-sm leading-relaxed">
+            I prefer a thoughtful, structured PDF or Palm reading delivered to me that I can revisit anytime.
+          </p>
+        </button>
+
+        <button onclick="selectCompassPath('sadhana')" id="compass-btn-sadhana" class="compass-btn sanctum-card rounded-2xl p-6 text-left cursor-pointer">
+          <div class="w-10 h-10 rounded-full bg-diya/15 border border-diya/30 flex items-center justify-center text-diya mb-4">
+            🪔
+          </div>
+          <h3 class="font-serif text-2xl text-parchment mb-2">Self-Guided Devi Sadhana &amp; Study</h3>
+          <p class="text-sand text-sm leading-relaxed">
+            I want step-by-step handbooks for Maa Kali, Maa Tara, or understanding the 7 Chakras.
+          </p>
+        </button>
+      </div>
+
+      <!-- Dynamic Compass Recommendation Box -->
+      <div id="compass-result" class="mt-8 rounded-2xl bg-sanctumLight border border-diya/35 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 transition-all">
+        <div class="space-y-2 max-w-2xl">
+          <span id="compass-badge" class="inline-block text-[11px] uppercase tracking-[0.2em] text-diya font-semibold">
+            Recommended Pathway • 45-Minutes LIVE Session
+          </span>
+          <h4 id="compass-title" class="font-serif text-2xl sm:text-3xl text-parchment">
+            45-Minutes LIVE Session — ₹3,000 (Reserve with ₹500 Advance)
+          </h4>
+          <p id="compass-desc" class="text-sand text-sm leading-relaxed">
+            Ideal for deep divers and old souls. Unlimited questions covering past patterns, karmic blocks, soul lessons, and upcoming shifts using tarot and intuitive channeling.
+          </p>
+        </div>
+        <div class="w-full md:w-auto shrink-0">
+          <button id="compass-cta" onclick="openBookingModal('live')" class="w-full md:w-auto px-6 py-3.5 rounded-full bg-diya text-obsidian font-semibold text-sm hover:bg-diyaHover transition-colors cursor-pointer">
+            Reserve Slot (₹500 Advance)
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONSULTATIONS & LIVE SESSION BOOKING ==================== -->
+  <section id="readings" class="py-16 sm:py-24 border-b border-borderWarm bg-sanctum/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header with Pranjal's Authentic Welcome Copy -->
+      <div class="max-w-3xl mx-auto text-center space-y-4 mb-14">
+        <span class="text-xs uppercase tracking-[0.22em] text-diya">Sacred Consultations</span>
+        <h2 class="font-serif text-3xl sm:text-5xl text-parchment">Welcome, Star ✨</h2>
+        <p class="text-sand text-sm sm:text-base leading-relaxed">
+          You’re about to book your session with me — a space created just for you. In live sessions, your questions are unlimited, and I’ll be offering you personal guidance, remedies, and insights to support your journey.
+        </p>
+      </div>
+
+      <!-- Offerings Grid -->
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Featured Offer: 45-Minutes LIVE Session -->
+        <div class="lg:col-span-7 sanctum-card rounded-3xl p-7 sm:p-10 relative flex flex-col justify-between border-diya/40">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+              <span class="px-3.5 py-1 rounded-full bg-sindoor/25 border border-sindoor/50 text-parchment text-xs font-medium tracking-wide">
+                Most Requested • 1-on-1 Sacred Space
+              </span>
+              <div class="text-right">
+                <span class="font-serif text-3xl sm:text-4xl font-semibold text-diya">₹3,000</span>
+                <span class="block text-xs text-sand">₹500 Advance to Lock Slot</span>
+              </div>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-3xl text-parchment mb-4">
+              💫 45-Minutes LIVE Session
+            </h3>
+
+            <p class="text-sand text-sm sm:text-base leading-relaxed mb-6">
+              For deep divers and old souls who wish to explore multiple areas in detail. This session allows us to journey through your energy layers — uncovering past patterns, karmic blocks, soul lessons, and upcoming shifts with both <strong class="text-parchment font-medium">tarot and intuitive channeling</strong>.
+            </p>
+
+            <!-- Key Highlights -->
+            <ul class="space-y-3 text-sm text-parchment/90 border-t border-borderWarm pt-6 mb-8">
+              <li class="flex items-start gap-3">
+                <span class="text-diya mt-0.5">✦</span>
+                <span><strong>Unlimited Questions:</strong> Ask freely across career, relationships, spiritual path, or inner blocks within our 45 minutes.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-diya mt-0.5">✦</span>
+                <span><strong>Personal Remedies &amp; Insights:</strong> Practical, grounded guidance tailored to your energy.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-diya mt-0.5">✦</span>
+                <span><strong>Personal WhatsApp Slot Alignment:</strong> Share your preferred date &amp; time—Pranjal will personally connect with you on WhatsApp to finalize your slot.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-borderWarm flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-xs text-sand">
+              Pay <strong class="text-parchment">₹500 advance</strong> now • Remaining ₹2,500 before session
+            </div>
+            <button onclick="openBookingModal('live')" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-diya text-obsidian font-semibold text-sm hover:bg-diyaHover transition-all shadow-diya cursor-pointer">
+              Book 45-Min Live Session
+            </button>
+          </div>
+        </div>
+
+        <!-- Secondary Offer: PDF / Palm Reading -->
+        <div class="lg:col-span-5 sanctum-card rounded-3xl p-7 sm:p-9 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-6">
+              <span class="px-3.5 py-1 rounded-full bg-diya/15 border border-diya/30 text-diya text-xs font-medium">
+                Digital Report
+              </span>
+              <span class="font-serif text-xl text-parchment">Written Analysis</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-3xl text-parchment mb-4">
+              📜 PDF / Palm Reading
+            </h3>
+
+            <p class="text-sand text-sm leading-relaxed mb-6">
+              Prefer a detailed written document you can read slowly and keep forever? Submit your palm photographs and core questions for an in-depth palmistry &amp; intuitive reading delivered as a personalized PDF.
+            </p>
+
+            <ul class="space-y-3 text-sm text-parchment/90 border-t border-borderWarm pt-6 mb-8">
+              <li class="flex items-start gap-3">
+                <span class="text-diya mt-0.5">✦</span>
+                <span>Detailed Palm line &amp; mount interpretation</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-diya mt-0.5">✦</span>
+                <span>Written answers &amp; remedies in a clean PDF report</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-diya mt-0.5">✦</span>
+                <span>No live call scheduling required</span>
+              </li>
+            </ul>
+          </div>
+
+          <button onclick="openBookingModal('pdf')" class="w-full py-3.5 rounded-full bg-obsidian border border-diya/40 text-parchment font-medium text-sm hover:border-diya hover:text-diya transition-colors cursor-pointer">
+            Request PDF / Palm Reading
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SADHANA LIBRARY & PUBLISHED BOOKS ==================== -->
+  <section id="library" class="py-16 sm:py-24 border-b border-borderWarm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="text-xs uppercase tracking-[0.22em] text-diya">The Sadhana Library</span>
+          <h2 class="font-serif text-3xl sm:text-5xl text-parchment mt-2">Guides &amp; Authored Books</h2>
+        </div>
+        <p class="text-sand text-sm sm:text-base max-w-md">
+          Step-by-step handbooks written by Pranjal Katoch to support sincere seekers in their daily Devi Sadhana and Chakra understanding.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7">
+        
+        <!-- Guide 1: Towards Kali -->
+        <article class="sanctum-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <!-- Custom Sacred Cover Art -->
+            <div class="h-56 bg-gradient-to-b from-[#261613] via-[#181311] to-sanctum p-6 flex flex-col items-center justify-center text-center border-b border-borderWarm relative">
+              <span class="text-[10px] uppercase tracking-[0.25em] text-diya/80 mb-2">Step-by-Step Handbook</span>
+              <div class="w-14 h-14 rounded-full border border-sindoor/60 bg-sindoor/15 flex items-center justify-center mb-3">
+                <span class="font-hindi text-2xl text-diya">काली</span>
+              </div>
+              <h3 class="font-serif text-2xl text-parchment">Towards Kali</h3>
+              <p class="text-xs text-sand italic">A Sadhana Guide</p>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs uppercase tracking-wider text-sand">Digital PDF Guide</span>
+                <span class="font-serif text-2xl font-semibold text-diya">₹99</span>
+              </div>
+              <p class="text-sand text-sm leading-relaxed">
+                A structured, step-by-step handbook designed to introduce sincere seekers to the foundational Kali Sadhana process with clarity, reverence, and discipline.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0 space-y-2.5">
+            <button onclick="openBookPreview('kali')" class="w-full py-2.5 rounded-xl bg-obsidian border border-borderWarm text-parchment text-xs font-medium hover:border-diya/50 transition-colors cursor-pointer">
+              Look Inside (Contents &amp; Notes)
+            </button>
+            <button onclick="openRazorpayPreview('Towards Kali — A Sadhana Guide', '₹99')" class="w-full py-3 rounded-xl bg-diya text-obsidian font-semibold text-sm hover:bg-diyaHover transition-colors cursor-pointer">
+              Get Instant PDF • ₹99
+            </button>
+          </div>
+        </article>
+
+        <!-- Guide 2: Towards Tara -->
+        <article class="sanctum-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <!-- Custom Sacred Cover Art -->
+            <div class="h-56 bg-gradient-to-b from-[#161D29] via-[#151518] to-sanctum p-6 flex flex-col items-center justify-center text-center border-b border-borderWarm relative">
+              <span class="text-[10px] uppercase tracking-[0.25em] text-diya/80 mb-2">Step-by-Step Handbook</span>
+              <div class="w-14 h-14 rounded-full border border-diya/50 bg-diya/10 flex items-center justify-center mb-3">
+                <span class="font-hindi text-2xl text-diya">तारा</span>
+              </div>
+              <h3 class="font-serif text-2xl text-parchment">Towards Tara</h3>
+              <p class="text-xs text-sand italic">A Sadhana Guide</p>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs uppercase tracking-wider text-sand">Digital PDF Guide</span>
+                <span class="font-serif text-2xl font-semibold text-diya">₹99</span>
+              </div>
+              <p class="text-sand text-sm leading-relaxed">
+                A step-by-step handbook crafted for Maa Tara Sadhana—guiding you through sacred preparation, invocation principles, and focused daily practice.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0 space-y-2.5">
+            <button onclick="openBookPreview('tara')" class="w-full py-2.5 rounded-xl bg-obsidian border border-borderWarm text-parchment text-xs font-medium hover:border-diya/50 transition-colors cursor-pointer">
+              Look Inside (Contents &amp; Notes)
+            </button>
+            <button onclick="openRazorpayPreview('Towards Tara — A Sadhana Guide', '₹99')" class="w-full py-3 rounded-xl bg-diya text-obsidian font-semibold text-sm hover:bg-diyaHover transition-colors cursor-pointer">
+              Get Instant PDF • ₹99
+            </button>
+          </div>
+        </article>
+
+        <!-- Book 3: Chakra: A Pocket Guide (Amazon Kindle) -->
+        <article class="sanctum-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <!-- Custom Sacred Cover Art -->
+            <div class="h-56 bg-gradient-to-b from-[#2A221B] via-[#1B1714] to-sanctum p-6 flex flex-col items-center justify-center text-center border-b border-borderWarm relative">
+              <span class="text-[10px] uppercase tracking-[0.25em] text-diya/80 mb-2">Published Kindle Book</span>
+              <div class="w-14 h-14 rounded-full border border-diya/50 bg-sindoor/15 flex items-center justify-center mb-3">
+                <span class="font-hindi text-2xl text-parchment">ॐ</span>
+              </div>
+              <h3 class="font-serif text-2xl text-parchment">Chakra: A Pocket Guide</h3>
+              <p class="text-xs text-sand italic">By Pranjal Katoch • 27 Pages</p>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-xs uppercase tracking-wider text-sand">Amazon Kindle</span>
+                <div class="text-right">
+                  <span class="font-serif text-2xl font-semibold text-diya">₹89</span>
+                  <span class="block text-[10px] text-sand">₹0 Kindle Unlimited</span>
+                </div>
+              </div>
+              <p class="text-sand text-sm leading-relaxed">
+                Summarizes all seven initial Chakras with charts, ruling goddesses, elemental associations, core strengths, and center mantras denoted inside every chakra diagram.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0 space-y-2.5">
+            <button onclick="openBookPreview('chakra')" class="w-full py-2.5 rounded-xl bg-obsidian border border-borderWarm text-parchment text-xs font-medium hover:border-diya/50 transition-colors cursor-pointer">
+              Read Excerpt &amp; Book Details
+            </button>
+            <a href="https://www.amazon.in/dp/B0CPFRTGQC" target="_blank" rel="noopener noreferrer" class="block w-full py-3 rounded-xl bg-obsidian border border-diya/50 text-diya font-semibold text-sm text-center hover:bg-diya hover:text-obsidian transition-colors">
+              View on Amazon India ↗
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== THE SACRED ARCHIVE (FORGOTTEN GODDESSES & LORE) ==================== -->
+  <section id="archive" class="py-16 sm:py-24 border-b border-borderWarm bg-sanctum/30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs uppercase tracking-[0.22em] text-diya">The Sacred Archive</span>
+          <h2 class="font-serif text-3xl sm:text-5xl text-parchment mt-2">Forgotten Goddesses &amp; Lore</h2>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex flex-wrap gap-2" id="archive-filters">
+          <button onclick="filterArchive('all')" data-filter="all" class="archive-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-diya text-obsidian cursor-pointer">
+            All Lore
+          </button>
+          <button onclick="filterArchive('goddesses')" data-filter="goddesses" class="archive-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-sanctum border border-borderWarm text-sand hover:text-parchment cursor-pointer">
+            Forgotten Goddesses
+          </button>
+          <button onclick="filterArchive('tantra')" data-filter="tantra" class="archive-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-sanctum border border-borderWarm text-sand hover:text-parchment cursor-pointer">
+            Tantra &amp; Karma
+          </button>
+          <button onclick="filterArchive('mahavidya')" data-filter="mahavidya" class="archive-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-sanctum border border-borderWarm text-sand hover:text-parchment cursor-pointer">
+            Mahavidyas &amp; Shiva
+          </button>
+        </div>
+      </div>
+
+      <!-- Lore Cards Grid -->
+      <div id="archive-grid" class="grid md:grid-cols-2 gap-6">
+        <!-- Populated dynamically via JS for clean filtering & modal reading -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT PRANJAL & KOLKA ARTISTRY ==================== -->
+  <section id="about" class="py-16 sm:py-24 border-b border-borderWarm">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="sanctum-card rounded-3xl p-8 sm:p-12">
+        <div class="grid md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-5 space-y-4">
+            <div class="aspect-[4/5] rounded-2xl bg-gradient-to-br from-[#241B17] via-obsidian to-[#1D1512] border border-diya/30 p-6 flex flex-col justify-between">
+              <div class="flex justify-between items-center text-xs text-diya/80">
+                <span>THE LIGHT LAMP</span>
+                <span>EST. 2020</span>
+              </div>
+              <div class="text-center my-auto space-y-3">
+                <div class="w-20 h-20 mx-auto rounded-full border border-diya/40 flex items-center justify-center bg-diya/5">
+                  <span class="font-serif italic text-3xl text-diya">PK</span>
+                </div>
+                <p class="font-serif text-2xl text-parchment">Pranjal Katoch</p>
+                <p class="text-xs text-sand tracking-widest uppercase">Devi Sadhak • Author • Tarot</p>
+              </div>
+              <div class="text-center text-[11px] text-sand/80 border-t border-borderWarm pt-3">
+                Devi • Tantra • Yoga • Kolka Artistry
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-7 space-y-5">
+            <span class="text-xs uppercase tracking-[0.22em] text-diya">About the Creator</span>
+            <h2 class="font-serif text-3xl sm:text-4xl text-parchment">
+              Exploring India’s Living Spiritual Heritage with Curiosity &amp; Devotion
+            </h2>
+            <p class="text-sand text-sm sm:text-base leading-relaxed">
+              India is not merely a geography—it is a living repository of thousands of years of sacred traditions, Tantric lineages, folk deities, and forgotten goddesses whose stories rarely reach modern seekers.
+            </p>
+            <p class="text-sand text-sm sm:text-base leading-relaxed">
+              Through <strong class="text-parchment font-medium">The Light Lamp</strong>, Pranjal Katoch brings together disciplined Devi Sadhana, Yoga, traditional Bengali <em class="text-diya">Kolka</em> forehead artistry, and intuitive Tarot &amp; Palm guidance—helping seekers reconnect with their roots and navigate personal life transitions with clarity.
+            </p>
+            <div class="pt-3 flex flex-wrap gap-3">
+              <a href="https://youtube.com/@TheLightLamp" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-obsidian border border-borderWarm text-xs font-medium text-parchment hover:border-diya transition-colors">
+                Watch on YouTube (@TheLightLamp) ↗
+              </a>
+              <a href="https://instagram.com/the_light_lamp_" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-obsidian border border-borderWarm text-xs font-medium text-parchment hover:border-diya transition-colors">
+                Follow on Instagram (@the_light_lamp_) ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER & BRAND COLLABORATIONS ==================== -->
+  <footer class="py-14 bg-obsidian text-sand text-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-borderWarm">
+        <div class="md:col-span-5 space-y-3">
+          <span class="font-serif text-2xl text-parchment block">The Light Lamp</span>
+          <p class="text-xs leading-relaxed text-sand/90 max-w-sm">
+            Sacred lore, step-by-step Sadhana guides, and personal 1-on-1 Tarot &amp; intuitive consultations by Pranjal Katoch.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-2 text-xs">
+          <span class="uppercase tracking-widest text-diya block mb-3">Quick Links</span>
+          <button onclick="openBookingModal('live')" class="block hover:text-parchment cursor-pointer">45-Min LIVE Session (₹3,000)</button>
+          <button onclick="openBookingModal('pdf')" class="block hover:text-parchment cursor-pointer">PDF / Palm Reading</button>
+          <a href="#library" class="block hover:text-parchment">Towards Kali &amp; Tara Guides (₹99)</a>
+          <a href="https://www.amazon.in/dp/B0CPFRTGQC" target="_blank" rel="noopener noreferrer" class="block hover:text-parchment">Chakra: A Pocket Guide (Amazon)</a>
+        </div>
+
+        <div class="md:col-span-3 space-y-3 text-xs">
+          <span class="uppercase tracking-widest text-diya block">Collaborations</span>
+          <p class="text-sand/90 leading-relaxed">
+            For heritage, wellness, and cultural brand partnerships or podcast invitations:
+          </p>
+          <button onclick="openCollabModal()" class="px-4 py-2 rounded-full bg-sanctum border border-diya/40 text-parchment hover:border-diya transition-colors cursor-pointer">
+            Brand &amp; Media Inquiry
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-sand/70">
+        <p>© 2026 The Light Lamp • Pranjal Katoch. All rights reserved.</p>
+        <p class="text-center sm:text-right max-w-lg">
+          Disclaimer: Sadhana guides and Tarot/Palm readings are offered for spiritual insight and educational purposes, not as medical, legal, or financial substitutes.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL 1: LIVE SESSION & PDF BOOKING FLOW ==================== -->
+  <div id="bookingModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-sanctum border border-diya/40 rounded-3xl max-w-xl w-full p-6 sm:p-8 relative my-8 shadow-diyaStrong">
+      <button onclick="closeModal('bookingModal')" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-obsidian border border-borderWarm flex items-center justify-center text-sand hover:text-parchment cursor-pointer">
+        ✕
+      </button>
+
+      <!-- Form State -->
+      <div id="bookingFormContainer">
+        <span class="text-[11px] uppercase tracking-[0.2em] text-diya block">Sacred Space Reservation</span>
+        <h3 class="font-serif text-3xl text-parchment mt-1">Book Your Session!</h3>
+        <p class="text-xs sm:text-sm text-sand mt-2 leading-relaxed">
+          Welcome, Star ✨ Take a moment to fill in your details below, and we’ll meet soon in this sacred space together.
+        </p>
+
+        <form id="sessionBookingForm" onsubmit="handleBookingSubmit(event)" class="mt-6 space-y-4">
+          <!-- Session Type Selector -->
+          <div>
+            <label class="block text-xs uppercase tracking-wider text-sand mb-2">Choose Session Option</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="sessionType" value="live" checked onchange="updateBookingSummary()" class="peer sr-only" />
+                <div class="p-3.5 rounded-2xl bg-obsidian border border-borderWarm peer-checked:border-diya peer-checked:bg-diya/10 transition-all">
+                  <span class="block text-sm font-medium text-parchment">💫 45-Min LIVE Session</span>
+                  <span class="block text-xs text-diya mt-0.5">₹3,000 (₹500 Advance)</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="sessionType" value="pdf" onchange="updateBookingSummary()" class="peer sr-only" />
+                <div class="p-3.5 rounded-2xl bg-obsidian border border-borderWarm peer-checked:border-diya peer-checked:bg-diya/10 transition-all">
+                  <span class="block text-sm font-medium text-parchment">📜 PDF / Palm Reading</span>
+                  <span class="block text-xs text-sand mt-0.5">Written Report Request</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-sand mb-1.5">Your Full Name *</label>
+              <input type="text" id="clientName" required placeholder="e.g. Aarohi Sharma" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-borderWarm text-sm text-parchment focus:outline-none focus:border-diya" />
+            </div>
+            <div>
+              <label class="block text-xs text-sand mb-1.5">WhatsApp Number *</label>
+              <input type="tel" id="clientWhatsapp" required placeholder="+91 98XXX XXXXX" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-borderWarm text-sm text-parchment focus:outline-none focus:border-diya" />
+            </div>
+          </div>
+
+          <div id="liveDateGroup" class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-sand mb-1.5">Preferred Date</label>
+              <input type="date" id="preferredDate" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-borderWarm text-sm text-parchment focus:outline-none focus:border-diya" />
+            </div>
+            <div>
+              <label class="block text-xs text-sand mb-1.5">Preferred Time Window</label>
+              <select id="preferredTime" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-borderWarm text-sm text-parchment focus:outline-none focus:border-diya">
+                <option value="Afternoon (12 PM – 4 PM IST)">Afternoon (12 PM – 4 PM IST)</option>
+                <option value="Evening (5 PM – 8 PM IST)">Evening (5 PM – 8 PM IST)</option>
+                <option value="Flexible / Align on WhatsApp">Flexible / Align on WhatsApp</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs text-sand mb-1.5">What would you like to explore? (Optional)</label>
+            <textarea id="clientNotes" rows="2" placeholder="Share your focus areas or questions (unlimited questions welcome during the live session)..." class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-borderWarm text-sm text-parchment focus:outline-none focus:border-diya"></textarea>
+          </div>
+
+          <!-- Pre-Session Sacred Checklist -->
+          <div class="p-4 rounded-2xl bg-obsidian/80 border border-borderWarm space-y-2">
+            <span class="text-[11px] uppercase tracking-wider text-diya font-medium block">Before We Meet</span>
+            <p id="bookingDynamicNote" class="text-xs text-sand leading-relaxed">
+              Please complete the payment of <strong class="text-parchment">₹500 (as an advance)</strong> for booking the slot. Pranjal will personally connect with you on WhatsApp to finalize the aligned slot. ✨
+            </p>
+          </div>
+
+          <button type="submit" id="bookingSubmitBtn" class="w-full py-3.5 rounded-full bg-diya text-obsidian font-semibold text-sm hover:bg-diyaHover transition-all shadow-diya cursor-pointer">
+            Proceed to ₹500 Advance Slot Confirmation
+          </button>
+        </form>
+      </div>
+
+      <!-- Confirmation Preview State -->
+      <div id="bookingSuccessContainer" class="hidden text-center py-4 space-y-5">
+        <div class="w-14 h-14 mx-auto rounded-full bg-diya/20 border border-diya flex items-center justify-center text-2xl">
+          ✨
+        </div>
+        <h3 class="font-serif text-3xl text-parchment">Slot Request Prepared, Star!</h3>
+        <p id="successSummaryText" class="text-sm text-sand leading-relaxed"></p>
+        <div class="p-4 rounded-2xl bg-obsidian border border-diya/30 text-left text-xs space-y-1.5 text-parchment/90">
+          <p><span class="text-diya">Next Step:</span> Complete your ₹500 advance via Razorpay, and Pranjal will message you directly on WhatsApp to finalize your exact session time.</p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <a href="https://tally.so/r/mJbRlr" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 rounded-full bg-diya text-obsidian font-semibold text-xs sm:text-sm text-center hover:bg-diyaHover transition-colors">
+            Open Official Tally / Payment Link ↗
+          </a>
+          <button onclick="resetBookingModal()" class="py-3 px-5 rounded-full bg-obsidian border border-borderWarm text-xs text-sand hover:text-parchment cursor-pointer">
+            Edit Details
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 2: LOOK INSIDE E-BOOK / BOOK PREVIEW ==================== -->
+  <div id="bookPreviewModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-sanctum border border-diya/40 rounded-3xl max-w-lg w-full p-6 sm:p-8 relative my-8 shadow-diyaStrong">
+      <button onclick="closeModal('bookPreviewModal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-obsidian border border-borderWarm flex items-center justify-center text-sand hover:text-parchment cursor-pointer">
+        ✕
+      </button>
+      <span id="previewTag" class="text-[11px] uppercase tracking-[0.2em] text-diya">Look Inside</span>
+      <h3 id="previewTitle" class="font-serif text-3xl text-parchment mt-1"></h3>
+      <p id="previewSubtitle" class="text-xs text-sand mt-1"></p>
+
+      <div id="previewBody" class="mt-5 p-5 rounded-2xl bg-obsidian border border-borderWarm space-y-3 text-sm text-sand leading-relaxed">
+      </div>
+
+      <div class="mt-6 flex items-center justify-between gap-4">
+        <span id="previewPrice" class="font-serif text-2xl text-diya font-semibold"></span>
+        <a id="previewActionBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full bg-diya text-obsidian font-semibold text-sm hover:bg-diyaHover transition-colors">
+          Proceed to Get Guide ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 3: LORE READER & VIDEO COMPANION ==================== -->
+  <div id="loreModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-sanctum border border-diya/40 rounded-3xl max-w-2xl w-full p-6 sm:p-8 relative my-8 shadow-diyaStrong">
+      <button onclick="closeModal('loreModal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-obsidian border border-borderWarm flex items-center justify-center text-sand hover:text-parchment cursor-pointer">
+        ✕
+      </button>
+      <span id="loreCategoryBadge" class="text-[11px] uppercase tracking-[0.2em] text-diya"></span>
+      <h3 id="loreTitle" class="font-serif text-3xl text-parchment mt-1"></h3>
+      <p id="loreHindiTitle" class="font-hindi text-sm text-diya/90 mt-1"></p>
+
+      <div class="mt-5 space-y-4 text-sm text-sand leading-relaxed">
+        <p id="loreSummary"></p>
+        <div class="p-4 rounded-2xl bg-obsidian border border-borderWarm">
+          <span class="text-xs uppercase tracking-wider text-parchment font-medium block mb-1.5">Key Themes Explored</span>
+          <p id="loreThemes" class="text-xs text-sand"></p>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-5 border-t border-borderWarm flex flex-col sm:flex-row items-center justify-between gap-3">
+        <a href="https://youtube.com/@TheLightLamp" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-sindoor text-parchment font-medium text-xs sm:text-sm text-center hover:opacity-90 transition-opacity">
+          Watch Episode on YouTube ↗
+        </a>
+        <a href="#library" onclick="closeModal('loreModal')" class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-obsidian border border-diya/40 text-diya text-xs sm:text-sm text-center hover:border-diya transition-colors">
+          Explore Related Sadhana Guides
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 4: BRAND COLLABORATION INQUIRY ==================== -->
+  <div id="collabModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4">
+    <div class="bg-sanctum border border-diya/40 rounded-3xl max-w-md w-full p-6 sm:p-8 relative shadow-diyaStrong">
+      <button onclick="closeModal('collabModal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-obsidian border border-borderWarm flex items-center justify-center text-sand hover:text-parchment cursor-pointer">
+        ✕
+      </button>
+      <span class="text-[11px] uppercase tracking-[0.2em] text-diya">Partnerships &amp; Press</span>
+      <h3 class="font-serif text-2xl text-parchment mt-1">Collaborate with The Light Lamp</h3>
+      <p class="text-xs text-sand mt-2 leading-relaxed">
+        Connect for authentic cultural storytelling, artisanal/wellness brand integrations, or podcast appearances.
+      </p>
+      <form onsubmit="handleCollabSubmit(event)" class="mt-5 space-y-3">
+        <input type="text" required placeholder="Brand / Organization Name" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-borderWarm text-sm text-parchment focus:outline-none focus:border-diya" />
+        <input type="email" required placeholder="Work Email" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-borderWarm text-sm text-parchment focus:outline-none focus:border-diya" />
+        <textarea rows="3" required placeholder="Brief campaign or collaboration note..." class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-borderWarm text-sm text-parchment focus:outline-none focus:border-diya"></textarea>
+        <button type="submit" id="collabSubmitBtn" class="w-full py-3 rounded-full bg-diya text-obsidian font-semibold text-sm hover:bg-diyaHover transition-colors cursor-pointer">
+          Send Collaboration Inquiry
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT INTERACTIVITY ==================== -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    function toggleMobileMenu() {
+      mobileMenu.classList.toggle('hidden');
+    }
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+    // Seeking Compass Data & Logic
+    const compassPaths = {
+      live: {
+        badge: 'Recommended Pathway • 45-Minutes LIVE Session',
+        title: '45-Minutes LIVE Session — ₹3,000 (Reserve with ₹500 Advance)',
+        desc: 'Ideal for deep divers and old souls. Unlimited questions covering past patterns, karmic blocks, soul lessons, and upcoming shifts using tarot and intuitive channeling.',
+        ctaText: 'Reserve Slot (₹500 Advance)',
+        action: () => openBookingModal('live')
+      },
+      pdf: {
+        badge: 'Recommended Pathway • Written Report',
+        title: 'Personalized PDF / Palm Reading',
+        desc: 'Best if you prefer a structured, written breakdown of your palm lines and personal questions that you can read at your own pace without scheduling a live call.',
+        ctaText: 'Request PDF / Palm Reading',
+        action: () => openBookingModal('pdf')
+      },
+      sadhana: {
+        badge: 'Recommended Pathway • Sadhana Library',
+        title: 'Towards Kali & Towards Tara Guides (₹99) + Chakra Pocket Guide',
+        desc: 'Start your self-guided spiritual study with step-by-step Sadhana handbooks or Pranjal’s 27-page pocket guide to the seven initial Chakras.',
+        ctaText: 'Browse Sadhana Library',
+        action: () => document.getElementById('library').scrollIntoView({ behavior: 'smooth' })
+      }
+    };
+
+    function selectCompassPath(key) {
+      document.querySelectorAll('.compass-btn').forEach(btn => {
+        btn.classList.remove('border-diya/50', 'ring-1', 'ring-diya/30');
+      });
+      const activeBtn = document.getElementById(`compass-btn-${key}`);
+      if (activeBtn) {
+        activeBtn.classList.add('border-diya/50', 'ring-1', 'ring-diya/30');
+      }
+
+      const data = compassPaths[key];
+      document.getElementById('compass-badge').textContent = data.badge;
+      document.getElementById('compass-title').textContent = data.title;
+      document.getElementById('compass-desc').textContent = data.desc;
+      const cta = document.getElementById('compass-cta');
+      cta.textContent = data.ctaText;
+      cta.onclick = data.action;
+    }
+
+    // Sacred Archive Data (Verified YouTube & Instagram Themes)
+    const loreEntries = [
+      {
+        id: 'lajja-gauri',
+        category: 'goddesses',
+        categoryLabel: 'Forgotten Goddesses • 25:16 Deep Dive',
+        title: 'Lajja Gauri — The Forgotten Goddess',
+        hindiTitle: 'क्या लज्जा गौरी कामुकता की देवी हैं? लज्जा गौरी कौन हैं?',
+        summary: 'A nuanced historical and spiritual exploration of Lajja Gauri—an ancient lotus-headed fertility and abundance deity whose true Tantric and folk symbolism was widely misunderstood or erased over centuries.',
+        themes: 'Ancient Indian Iconography • Fertility & Creation Symbolism • Misunderstood Sacred Feminine'
+      },
+      {
+        id: 'kubjika',
+        category: 'goddesses',
+        categoryLabel: 'Forgotten Goddesses Series • 11:37',
+        title: 'Kubjika — Tantra’s Most Secret Goddess',
+        hindiTitle: 'तंत्र की सबसे गुप्त देवी || Kubjika',
+        summary: 'Exploring the esoteric tradition of Goddess Kubjika—the coiled, primordial Shakti revered in secretive Tantric lineages, her symbolism, and why her worship remained veiled from mainstream discourse.',
+        themes: 'Kundalini & Coiled Shakti • Esoteric Tantric Lineages • Hidden Devi Traditions'
+      },
+      {
+        id: 'rinanubandhan',
+        category: 'tantra',
+        categoryLabel: 'Tantra & Karma • 2-Part Series',
+        title: 'Rinanubandhan — How Physical & Energetic Karma Works',
+        hindiTitle: 'ऋणानुबंध || Severing Karma & Energy Layers',
+        summary: 'An honest, grounded breakdown of Rinanubandhan—the karmic memory carried across physical bonds, relationships, and lineage—and how conscious awareness helps release energetic entanglements.',
+        themes: 'Karmic Debt & Memory • Energy Layers • Conscious Detachment'
+      },
+      {
+        id: 'mahavidyas',
+        category: 'mahavidya',
+        categoryLabel: 'Mahavidyas & Shiva-Rupas',
+        title: 'The Ten Mahavidyas & Sacred Shiva-Rupas',
+        hindiTitle: 'दस महाविद्या और शिव के रहस्यमय रूप',
+        summary: 'Understanding the fierce and compassionate wisdom forms of Adi Shakti—from Maa Kali and Maa Tara to Tripura Sundari—alongside their inseparable Bhairava and Shiva counterparts.',
+        themes: 'Shakta Philosophy • Kali & Tara Sadhana Foundations • Iconography & Mantras'
+      }
+    ];
+
+    function renderArchive(filter = 'all') {
+      const grid = document.getElementById('archive-grid');
+      const filtered = filter === 'all' ? loreEntries : loreEntries.filter(item => item.category === filter);
+      
+      grid.innerHTML = filtered.map(item => `
+        <article class="sanctum-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.18em] text-diya block mb-2">${item.categoryLabel}</span>
+            <h3 class="font-serif text-2xl text-parchment mb-1">${item.title}</h3>
+            <p class="font-hindi text-xs text-sand/90 mb-4">${item.hindiTitle}</p>
+            <p class="text-sand text-sm leading-relaxed mb-5">${item.summary}</p>
+          </div>
+          <div class="pt-4 border-t border-borderWarm flex items-center justify-between">
+            <span class="text-[11px] text-sand/80">Bilingual Notes + Video</span>
+            <button onclick="openLoreModal('${item.id}')" class="text-xs font-semibold text-diya hover:text-diyaHover flex items-center gap-1 cursor-pointer">
+              Read Lore &amp; Watch <span>→</span>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterArchive(category) {
+      document.querySelectorAll('.archive-filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.className = 'archive-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-diya text-obsidian cursor-pointer';
+        } else {
+          btn.className = 'archive-filter-btn px-4 py-2 rounded-full text-xs font-medium bg-sanctum border border-borderWarm text-sand hover:text-parchment cursor-pointer';
+        }
+      });
+      renderArchive(category);
+    }
+
+    // Initialize Archive
+    renderArchive('all');
+
+    // Lore Modal
+    function openLoreModal(id) {
+      const entry = loreEntries.find(e => e.id === id);
+      if (!entry) return;
+      document.getElementById('loreCategoryBadge').textContent = entry.categoryLabel;
+      document.getElementById('loreTitle').textContent = entry.title;
+      document.getElementById('loreHindiTitle').textContent = entry.hindiTitle;
+      document.getElementById('loreSummary').textContent = entry.summary;
+      document.getElementById('loreThemes').textContent = entry.themes;
+      document.getElementById('loreModal').classList.remove('hidden');
+    }
+
+    // Book & Sadhana Guide Preview Modal
+    const bookPreviews = {
+      kali: {
+        tag: 'Razorpay Digital Store • Sadhana Guide',
+        title: 'Towards Kali — A Sadhana Guide',
+        subtitle: 'Step-by-step handbook designed for beginners & sincere devotees',
+        price: '₹99.00',
+        url: 'https://pages.razorpay.com/stores/st_TCpLYCdRe0hh01',
+        cta: 'Buy on Razorpay Store ↗',
+        body: `
+          <p><strong class="text-parchment">What’s Inside:</strong> A clear, step-by-step handbook walking you through the foundational Kali Sadhana process without overwhelming jargon.</p>
+          <ul class="space-y-1.5 text-xs text-parchment/90 list-disc pl-4">
+            <li>Mental &amp; sacred space preparation before beginning Sadhana</li>
+            <li>Step-by-step daily sequence, posture, and foundational invocation</li>
+            <li>Important ethical discipline &amp; informational guidelines</li>
+          </ul>
+          <p class="text-[11px] text-sand/80 italic pt-2">Note: Intended for informational &amp; spiritual guidance purposes.</p>
+        `
+      },
+      tara: {
+        tag: 'Razorpay Digital Store • Sadhana Guide',
+        title: 'Towards Tara — A Sadhana Guide',
+        subtitle: 'Step-by-step handbook designed for Maa Tara Sadhana',
+        price: '₹99.00',
+        url: 'https://pages.razorpay.com/stores/st_TCpLYCdRe0hh01',
+        cta: 'Buy on Razorpay Store ↗',
+        body: `
+          <p><strong class="text-parchment">What’s Inside:</strong> Dedicated to Maa Tara—the compassionate guiding star who ferries seekers across difficulties.</p>
+          <ul class="space-y-1.5 text-xs text-parchment/90 list-disc pl-4">
+            <li>Understanding Maa Tara’s core spiritual essence</li>
+            <li>Step-by-step Sadhana structure, rules, and daily rhythm</li>
+            <li>Practical guidance for maintaining consistency in devotion</li>
+          </ul>
+          <p class="text-[11px] text-sand/80 italic pt-2">Note: Intended for informational &amp; spiritual guidance purposes.</p>
+        `
+      },
+      chakra: {
+        tag: 'Amazon Kindle Edition • 27 Pages',
+        title: 'Chakra: A Pocket Guide',
+        subtitle: 'Written by Pranjal Katoch • Word count ~3,000+',
+        price: '₹89 (or ₹0 Kindle Unlimited)',
+        url: 'https://www.amazon.in/dp/B0CPFRTGQC',
+        cta: 'Get on Amazon India ↗',
+        body: `
+          <p class="italic text-parchment">“Every Chakra leads to liberation with the right type of Sadhana, hence 112 ways of liberation. But the outer two can never be touched without complete devotion.”</p>
+          <p>Summarizes all seven initial Chakras with visual charts, ruling goddesses, elemental associations, core strengths, and center mantras denoted in the very center of every chakra diagram.</p>
+        `
+      }
+    };
+
+    function openBookPreview(key) {
+      const b = bookPreviews[key];
+      document.getElementById('previewTag').textContent = b.tag;
+      document.getElementById('previewTitle').textContent = b.title;
+      document.getElementById('previewSubtitle').textContent = b.subtitle;
+      document.getElementById('previewBody').innerHTML = b.body;
+      document.getElementById('previewPrice').textContent = b.price;
+      const btn = document.getElementById('previewActionBtn');
+      btn.href = b.url;
+      btn.textContent = b.cta;
+      document.getElementById('bookPreviewModal').classList.remove('hidden');
+    }
+
+    function openRazorpayPreview(title, price) {
+      const key = title.toLowerCase().includes('kali') ? 'kali' : 'tara';
+      openBookPreview(key);
+    }
+
+    // Booking Modal Logic
+    function openBookingModal(type = 'live') {
+      resetBookingModal();
+      const radio = document.querySelector(`input[name="sessionType"][value="${type}"]`);
+      if (radio) radio.checked = true;
+      updateBookingSummary();
+      document.getElementById('bookingModal').classList.remove('hidden');
+    }
+
+    function updateBookingSummary() {
+      const selected = document.querySelector('input[name="sessionType"]:checked').value;
+      const liveDateGroup = document.getElementById('liveDateGroup');
+      const dynamicNote = document.getElementById('bookingDynamicNote');
+      const submitBtn = document.getElementById('bookingSubmitBtn');
+
+      if (selected === 'live') {
+        liveDateGroup.classList.remove('hidden');
+        dynamicNote.innerHTML = 'Please complete the payment of <strong class="text-parchment">₹500 (as an advance)</strong> for booking the 45-minute slot (Total ₹3,000). Pranjal will personally connect with you on WhatsApp to finalize the aligned slot. ✨';
+        submitBtn.textContent = 'Proceed to ₹500 Advance Slot Confirmation';
+      } else {
+        liveDateGroup.classList.add('hidden');
+        dynamicNote.innerHTML = 'After submitting your request, you will be directed to share clear palm photographs &amp; questions so Pranjal can prepare your written PDF report.';
+        submitBtn.textContent = 'Proceed to PDF / Palm Reading Request';
+      }
+    }
+
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const whatsapp = document.getElementById('clientWhatsapp').value.trim();
+      const selected = document.querySelector('input[name="sessionType"]:checked').value;
+      const date = document.getElementById('preferredDate').value || 'Flexible';
+      const time = document.getElementById('preferredTime').value;
+
+      const summary = selected === 'live'
+        ? `Thank you, <strong class="text-parchment">${name}</strong>. Your <strong class="text-diya">45-Minutes LIVE Session (₹3,000)</strong> preference (${date} • ${time}) is ready. We will reach out on <strong class="text-parchment">${whatsapp}</strong> once your ₹500 advance is completed.`
+        : `Thank you, <strong class="text-parchment">${name}</strong>. Your <strong class="text-diya">PDF / Palm Reading</strong> request is ready for WhatsApp confirmation at <strong class="text-parchment">${whatsapp}</strong>.`;
+
+      document.getElementById('successSummaryText').innerHTML = summary;
+      document.getElementById('bookingFormContainer').classList.add('hidden');
+      document.getElementById('bookingSuccessContainer').classList.remove('hidden');
+    }
+
+    function resetBookingModal() {
+      document.getElementById('bookingFormContainer').classList.remove('hidden');
+      document.getElementById('bookingSuccessContainer').classList.add('hidden');
+    }
+
+    // Collab Modal
+    function openCollabModal() {
+      document.getElementById('collabModal').classList.remove('hidden');
+    }
+
+    function handleCollabSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('collabSubmitBtn');
+      btn.textContent = 'Inquiry Noted ✓';
+      setTimeout(() => {
+        closeModal('collabModal');
+        btn.textContent = 'Send Collaboration Inquiry';
+        e.target.reset();
+      }, 1200);
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+
+    // Close modals on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        ['bookingModal', 'bookPreviewModal', 'loreModal', 'collabModal'].forEach(closeModal);
+      }
+    });
+  </script>
+</body>
+</html>

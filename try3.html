@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>The Light Lamp — Pranjal Katoch | YouTuber, Author, Courses &amp; Readings</title>
+  <meta name="description" content="Official creator hub of Pranjal Katoch (@TheLightLamp). Watch Forgotten Goddesses videos, explore Chakra & Sadhana books, join Tarot courses, and book 1-on-1 readings." />
+
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            burgundy: '#3A0F34',
+            burgundyDark: '#240820',
+            burgundyLight: '#4E1746',
+            mist: '#DDE3E8',
+            cream: '#FAF8F5',
+            gold: '#EAAA00',
+            goldHover: '#F5B814',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            hindi: ['"Noto Sans Devanagari"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Strict Zero Horizontal Overflow & Box Sizing */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      background-color: #FAF8F5;
+      color: #240820;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    /* Responsive Fluid Typography using clamp() so Hindi & English never clip on 360px screens */
+    .hero-title {
+      font-size: clamp(2.1rem, 5.5vw, 3.75rem);
+      line-height: 1.12;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 4vw, 2.75rem);
+      line-height: 1.18;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+
+    /* Clean elevated card hover */
+    .editorial-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    @media (hover: hover) {
+      .editorial-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 14px 30px -10px rgba(58, 15, 52, 0.16);
+        border-color: #EAAA00;
+      }
+    }
+
+    /* Modal Backdrop */
+    .modal-backdrop {
+      background-color: rgba(36, 8, 32, 0.82);
+      backdrop-filter: blur(5px);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #DDE3E8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #3A0F34;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-burgundyDark">
+
+  <!-- ==================== STICKY HEADER & NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-burgundy text-mist border-b border-mist/15 shadow-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      
+      <!-- Creator Logo & Title -->
+      <a href="#" class="flex items-center gap-2.5 sm:gap-3 min-w-0 focus:outline-none">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-burgundyDark border border-gold/60 flex items-center justify-center shrink-0">
+          <!-- Sacred Lamp SVG -->
+          <svg class="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2.5C12 2.5 15 6 15 8.5C15 10.2 13.7 11.5 12 11.5C10.3 11.5 9 10.2 9 8.5C9 6 12 2.5 12 2.5Z" fill="#EAAA00" fill-opacity="0.35"/>
+            <path d="M4.5 14.5C4.5 14.5 7.8 16 12 16C16.2 16 19.5 14.5 19.5 14.5C18.8 18 15.8 20.2 12 20.2C8.2 20.2 5.2 18 4.5 14.5Z" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M9 21.5H15" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <span class="font-serif text-lg sm:text-2xl font-bold tracking-wide text-white block truncate leading-tight">The Light Lamp</span>
+          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-gold block truncate">Pranjal Katoch</span>
+        </div>
+      </a>
+
+      <!-- Desktop Horizontal Nav -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-mist">
+        <a href="#services" class="hover:text-gold transition-colors py-2">What I Do</a>
+        <a href="#youtube" class="hover:text-gold transition-colors py-2">YouTube &amp; Videos</a>
+        <a href="#books" class="hover:text-gold transition-colors py-2">Books &amp; Guides</a>
+        <a href="#courses" class="hover:text-gold transition-colors py-2">Courses</a>
+        <a href="#consultations" class="hover:text-gold transition-colors py-2">Readings</a>
+        <a href="#about" class="hover:text-gold transition-colors py-2">About</a>
+      </nav>
+
+      <!-- Action Buttons + Mobile Hamburger -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a href="https://www.youtube.com/@TheLightLamp" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-mist/30 text-mist text-xs font-semibold hover:border-gold hover:text-gold transition-colors min-h-[40px]">
+          <span>▶</span> YouTube
+        </a>
+        <a href="#consultations" class="inline-flex items-center justify-center px-3.5 sm:px-5 py-2 rounded-full bg-gold text-burgundyDark font-bold text-xs sm:text-sm hover:bg-goldHover transition-colors min-h-[40px]">
+          Book Session
+        </a>
+        <button id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl bg-burgundyDark border border-mist/25 text-mist hover:border-gold hover:text-gold transition-colors cursor-pointer">
+          <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Full-Width Mobile Drawer -->
+    <div id="mobileDrawer" class="hidden lg:hidden bg-burgundyDark border-t border-mist/15 px-4 pt-3 pb-6 space-y-1">
+      <a href="#services" onclick="closeMobileDrawer()" class="flex items-center justify-between py-3 px-3 rounded-xl text-mist hover:bg-burgundy hover:text-gold font-medium text-sm min-h-[44px]">
+        <span>What Pranjal Does (Services)</span>
+        <span class="text-gold">→</span>
+      </a>
+      <a href="#youtube" onclick="closeMobileDrawer()" class="flex items-center justify-between py-3 px-3 rounded-xl text-mist hover:bg-burgundy hover:text-gold font-medium text-sm min-h-[44px]">
+        <span>YouTube Channel &amp; Videos</span>
+        <span class="text-gold">→</span>
+      </a>
+      <a href="#books" onclick="closeMobileDrawer()" class="flex items-center justify-between py-3 px-3 rounded-xl text-mist hover:bg-burgundy hover:text-gold font-medium text-sm min-h-[44px]">
+        <span>Published Books &amp; Sadhana Guides</span>
+        <span class="text-gold">→</span>
+      </a>
+      <a href="#courses" onclick="closeMobileDrawer()" class="flex items-center justify-between py-3 px-3 rounded-xl text-mist hover:bg-burgundy hover:text-gold font-medium text-sm min-h-[44px]">
+        <span>Learn Tarot &amp; Sadhana Courses</span>
+        <span class="text-gold">→</span>
+      </a>
+      <a href="#consultations" onclick="closeMobileDrawer()" class="flex items-center justify-between py-3 px-3 rounded-xl text-mist hover:bg-burgundy hover:text-gold font-medium text-sm min-h-[44px]">
+        <span>1-on-1 Live &amp; PDF Readings</span>
+        <span class="text-gold">→</span>
+      </a>
+      <a href="#about" onclick="closeMobileDrawer()" class="flex items-center justify-between py-3 px-3 rounded-xl text-mist hover:bg-burgundy hover:text-gold font-medium text-sm min-h-[44px]">
+        <span>About Pranjal Katoch</span>
+        <span class="text-gold">→</span>
+      </a>
+
+      <div class="pt-3 grid grid-cols-2 gap-2.5 px-2">
+        <a href="https://www.youtube.com/@TheLightLamp" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-3 rounded-xl bg-burgundy border border-mist/25 text-mist text-xs font-semibold min-h-[44px]">
+          ▶ YouTube (@TheLightLamp)
+        </a>
+        <a href="https://www.instagram.com/the_light_lamp_/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-3 rounded-xl bg-burgundy border border-mist/25 text-mist text-xs font-semibold min-h-[44px]">
+          ✦ Instagram (165K)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 1. YOUTUBER & CREATOR HERO (#3A0F34) ==================== -->
+  <section class="bg-burgundy text-mist py-12 sm:py-16 lg:py-24 border-b border-mist/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        
+        <!-- Left Creator Story & Direct Links -->
+        <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+          <!-- Verified Social Pills -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a href="https://www.youtube.com/@TheLightLamp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-burgundyDark border border-gold/40 text-xs font-medium text-mist hover:border-gold transition-colors">
+              <span class="w-2 h-2 rounded-full bg-gold"></span>
+              <span>YouTube: <strong class="text-white">@TheLightLamp</strong> • 9.74K Subs</span>
+            </a>
+            <a href="https://www.instagram.com/the_light_lamp_/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-burgundyDark border border-mist/25 text-xs font-medium text-mist hover:border-gold transition-colors">
+              <span class="w-2 h-2 rounded-full bg-mist"></span>
+              <span>Instagram: <strong class="text-white">@the_light_lamp_</strong> • 165K</span>
+            </a>
+          </div>
+
+          <h1 class="hero-title font-serif font-bold text-white">
+            Pranjal Katoch — <span class="text-gold italic">The Light Lamp</span>
+          </h1>
+
+          <p class="text-mist/95 text-base sm:text-lg leading-relaxed max-w-2xl">
+            YouTuber, Author, Devi Sadhak &amp; Tarot Mentor exploring India’s <strong class="text-white font-semibold">Forgotten Goddesses, Mahavidyas, Tantra, and Karma</strong>—while guiding seekers personally through books, courses, and 1-on-1 readings.
+          </p>
+
+          <p class="font-hindi text-sm sm:text-base text-gold bg-burgundyDark/70 border-l-4 border-gold px-4 py-3 rounded-r-xl leading-relaxed">
+            “भारतीय आध्यात्मिकता, तंत्र, महाविद्याएँ और भूली-बिसरी देवियों की अनसुनी कथाओं को सरल और प्रामाणिक रूप में समझने का मंच।”
+          </p>
+
+          <!-- Two Clean Non-Overlapping CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+            <a href="https://www.youtube.com/@TheLightLamp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-gold text-burgundyDark font-bold text-sm hover:bg-goldHover transition-colors min-h-[48px] shadow-lg">
+              <span>▶</span> Watch Latest Videos on YouTube
+            </a>
+            <a href="#consultations" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-transparent border-2 border-mist text-white font-semibold text-sm hover:bg-mist hover:text-burgundyDark transition-colors min-h-[48px]">
+              Book LIVE Session ✨
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Framed Creator Identity Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl bg-burgundyDark border border-gold/35 p-6 sm:p-8 shadow-2xl space-y-6">
+            <div class="flex items-center justify-between border-b border-mist/15 pb-4">
+              <div>
+                <span class="text-[11px] uppercase tracking-[0.2em] text-gold font-semibold block">Creator &amp; Educator Hub</span>
+                <span class="font-serif text-2xl font-bold text-white">The Light Lamp</span>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-semibold">
+                255+ Videos
+              </span>
+            </div>
+
+            <!-- Sacred Emblem & Core Roles -->
+            <div class="flex items-center gap-4 bg-burgundy/80 p-4 rounded-2xl border border-mist/10">
+              <div class="w-16 h-16 rounded-2xl bg-burgundyDark border border-gold/50 flex flex-col items-center justify-center shrink-0">
+                <span class="font-hindi text-2xl text-gold font-bold">दीपक</span>
+                <span class="text-[9px] uppercase tracking-widest text-mist/80">Est. 2020</span>
+              </div>
+              <div class="min-w-0">
+                <p class="font-serif text-xl font-bold text-white truncate">Pranjal Katoch</p>
+                <p class="text-xs text-mist/90 leading-relaxed mt-0.5">
+                  Devi Sadhak • Occultist • Yoga • Author of <em>Chakra: A Pocket Guide</em>
+                </p>
+              </div>
+            </div>
+
+            <!-- 4 Quick-Jump Directory Tiles inside Hero Card -->
+            <div class="grid grid-cols-2 gap-3 text-left">
+              <a href="#youtube" class="p-3.5 rounded-2xl bg-burgundy hover:bg-burgundyLight border border-mist/15 transition-colors">
+                <span class="text-gold text-xs font-bold block">01 • YOUTUBE</span>
+                <span class="text-white text-sm font-semibold mt-0.5 block">Forgotten Goddesses</span>
+              </a>
+              <a href="#books" class="p-3.5 rounded-2xl bg-burgundy hover:bg-burgundyLight border border-mist/15 transition-colors">
+                <span class="text-gold text-xs font-bold block">02 • BOOKS &amp; PDFS</span>
+                <span class="text-white text-sm font-semibold mt-0.5 block">Chakra, Kali &amp; Tara</span>
+              </a>
+              <a href="#courses" class="p-3.5 rounded-2xl bg-burgundy hover:bg-burgundyLight border border-mist/15 transition-colors">
+                <span class="text-gold text-xs font-bold block">03 • COURSES</span>
+                <span class="text-white text-sm font-semibold mt-0.5 block">Learn Tarot &amp; Sadhana</span>
+              </a>
+              <a href="#consultations" class="p-3.5 rounded-2xl bg-burgundy hover:bg-burgundyLight border border-mist/15 transition-colors">
+                <span class="text-gold text-xs font-bold block">04 • READINGS</span>
+                <span class="text-white text-sm font-semibold mt-0.5 block">45-Min Live &amp; Palm</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. WHAT PRANJAL DOES ("KYA-KYA KARATI HAIN") (#DDE3E8) ==================== -->
+  <section id="services" class="bg-mist py-14 sm:py-20 border-b border-burgundy/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10 sm:mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-burgundy text-gold text-xs font-bold uppercase tracking-wider mb-3">
+          Complete Overview
+        </span>
+        <h2 class="section-title font-serif font-bold text-burgundy">
+          What Pranjal Katoch Does &amp; Offers
+        </h2>
+        <p class="text-burgundyDark/85 text-sm sm:text-base mt-2.5 leading-relaxed">
+          Everything under <strong>The Light Lamp</strong> brings together research-backed YouTube storytelling, published spiritual books, structured Tarot learning, and personal consultations.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+        <!-- Pillar 1 -->
+        <div class="editorial-card bg-white rounded-2xl p-6 border border-burgundy/15 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-burgundy text-gold flex items-center justify-center font-bold text-lg mb-4">
+              ▶
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-burgundy mb-2">YouTube Mythology &amp; Lore</h3>
+            <p class="text-burgundyDark/80 text-sm leading-relaxed">
+              In-depth bilingual (Hindi + English) videos on Forgotten Goddesses (<em>Lajja Gauri, Kubjika</em>), Ten Mahavidyas, Tantra, and <em>Rinanubandhan</em> (Karma).
+            </p>
+          </div>
+          <a href="#youtube" class="mt-5 inline-flex items-center gap-1 text-xs font-bold text-burgundy hover:text-burgundyLight">
+            Explore Channel &amp; Videos →
+          </a>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="editorial-card bg-white rounded-2xl p-6 border border-burgundy/15 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-burgundy text-gold flex items-center justify-center font-bold text-lg mb-4">
+              📖
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-burgundy mb-2">Books &amp; Sadhana Guides</h3>
+            <p class="text-burgundyDark/80 text-sm leading-relaxed">
+              Published author of <em>Chakra: A Pocket Guide</em> on Amazon Kindle, plus step-by-step digital Sadhana handbooks for <em>Maa Kali</em> and <em>Maa Tara</em>.
+            </p>
+          </div>
+          <a href="#books" class="mt-5 inline-flex items-center gap-1 text-xs font-bold text-burgundy hover:text-burgundyLight">
+            View All 3 Books →
+          </a>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="editorial-card bg-white rounded-2xl p-6 border border-burgundy/15 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-burgundy text-gold flex items-center justify-center font-bold text-lg mb-4">
+              ✦
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-burgundy mb-2">Tarot &amp; Sadhana Courses</h3>
+            <p class="text-burgundyDark/80 text-sm leading-relaxed">
+              Structured learning programs for seekers who want to learn intuitive Tarot reading, card spreads, ethical reading rules, and foundational Devi Sadhana.
+            </p>
+          </div>
+          <a href="#courses" class="mt-5 inline-flex items-center gap-1 text-xs font-bold text-burgundy hover:text-burgundyLight">
+            See Course Curriculum →
+          </a>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="editorial-card bg-white rounded-2xl p-6 border border-burgundy/15 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-burgundy text-gold flex items-center justify-center font-bold text-lg mb-4">
+              💫
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-burgundy mb-2">1-on-1 Live &amp; Palm Readings</h3>
+            <p class="text-burgundyDark/80 text-sm leading-relaxed">
+              Personal 45-minute LIVE sessions (unlimited questions, Tarot + intuitive channeling + remedies) and detailed written PDF / Palm reading reports.
+            </p>
+          </div>
+          <a href="#consultations" class="mt-5 inline-flex items-center gap-1 text-xs font-bold text-burgundy hover:text-burgundyLight">
+            Book a Consultation →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. YOUTUBE CHANNEL & FEATURED VIDEOS (#FAF8F5) ==================== -->
+  <section id="youtube" class="bg-cream py-14 sm:py-20 border-b border-burgundy/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- YouTube Channel Banner Bar -->
+      <div class="rounded-3xl bg-burgundy text-mist p-6 sm:p-8 mb-10 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-lg">
+        <div class="space-y-2">
+          <div class="inline-flex items-center gap-2 text-gold text-xs font-bold uppercase tracking-widest">
+            <span>▶ Official YouTube Channel</span>
+            <span>•</span>
+            <span>youtube.com/@TheLightLamp</span>
+          </div>
+          <h2 class="section-title font-serif font-bold text-white">
+            The Light Lamp on YouTube
+          </h2>
+          <p class="text-mist/90 text-sm max-w-2xl leading-relaxed">
+            9.74K+ Subscribers • 255 Videos exploring Sanatan Dharma, Forgotten Goddesses, Tantra, Mahavidyas, and Indian spiritual heritage.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+          <a href="https://www.youtube.com/@TheLightLamp?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-gold text-burgundyDark font-bold text-sm hover:bg-goldHover transition-colors min-h-[46px]">
+            <span>▶</span> Subscribe on YouTube
+          </a>
+          <a href="https://www.youtube.com/@TheLightLamp/videos" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-5 py-3.5 rounded-full border border-mist/35 text-white font-semibold text-sm hover:border-gold hover:text-gold transition-colors min-h-[46px]">
+            All 255 Videos ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap items-center gap-2.5 mb-8" id="videoFilterBar">
+        <button onclick="filterVideos('all')" data-cat="all" class="video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-burgundy text-gold min-h-[42px] cursor-pointer">
+          All Featured Series
+        </button>
+        <button onclick="filterVideos('goddesses')" data-cat="goddesses" class="video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-mist text-burgundyDark hover:bg-burgundy/10 min-h-[42px] cursor-pointer">
+          Forgotten Goddesses
+        </button>
+        <button onclick="filterVideos('karma')" data-cat="karma" class="video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-mist text-burgundyDark hover:bg-burgundy/10 min-h-[42px] cursor-pointer">
+          Tantra &amp; Karma
+        </button>
+        <button onclick="filterVideos('sadhana')" data-cat="sadhana" class="video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-mist text-burgundyDark hover:bg-burgundy/10 min-h-[42px] cursor-pointer">
+          Mahavidyas &amp; Sadhana
+        </button>
+      </div>
+
+      <!-- Videos Grid -->
+      <div id="youtubeVideosGrid" class="grid md:grid-cols-2 gap-6">
+        <!-- Rendered dynamically by JS with clean zero-overflow editorial thumbnails -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. PUBLISHED BOOKS & SADHANA GUIDES (#DDE3E8) ==================== -->
+  <section id="books" class="bg-mist py-14 sm:py-20 border-b border-burgundy/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10 sm:mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-burgundy text-gold text-xs font-bold uppercase tracking-wider mb-3">
+          Published Works &amp; Handbooks
+        </span>
+        <h2 class="section-title font-serif font-bold text-burgundy">
+          Books &amp; Sadhana Guides by Pranjal
+        </h2>
+        <p class="text-burgundyDark/85 text-sm sm:text-base mt-2.5 leading-relaxed">
+          Practical, step-by-step spiritual books authored by Pranjal Katoch—available instantly on Amazon Kindle and her official Razorpay store.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 sm:gap-7">
+        
+        <!-- BOOK 1: Chakra: A Pocket Guide (Amazon) -->
+        <article class="editorial-card bg-white rounded-3xl overflow-hidden border border-burgundy/15 flex flex-col justify-between">
+          <div>
+            <!-- Custom Editorial Book Cover Graphic -->
+            <div class="bg-burgundy p-6 text-center border-b-4 border-gold">
+              <span class="inline-block px-3 py-1 rounded-full bg-gold text-burgundyDark text-[11px] font-bold uppercase tracking-wider mb-3">
+                Amazon Kindle • 4.7 ★
+              </span>
+              <div class="w-16 h-16 mx-auto rounded-full bg-burgundyDark border-2 border-gold flex items-center justify-center mb-3">
+                <span class="font-hindi text-3xl text-gold font-bold">ॐ</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-white">Chakra: A Pocket Guide</h3>
+              <p class="text-xs text-mist/90 mt-1">By Pranjal Katoch (Author) • 27 Pages</p>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <div class="flex items-baseline justify-between border-b border-mist pb-3">
+                <span class="text-xs font-semibold uppercase tracking-wider text-burgundy/75">Kindle Edition</span>
+                <div class="text-right">
+                  <span class="font-serif text-2xl font-bold text-burgundy">₹89</span>
+                  <span class="block text-[11px] text-burgundyDark/75">₹0 with Kindle Unlimited</span>
+                </div>
+              </div>
+
+              <p class="text-burgundyDark/85 text-sm leading-relaxed">
+                Summarizes all seven initial Chakras with visual charts, ruling goddesses, elemental associations, core strengths, and center mantras denoted inside every chakra diagram.
+              </p>
+
+              <ul class="text-xs text-burgundyDark/80 space-y-1.5 bg-cream p-3.5 rounded-xl border border-mist">
+                <li>✓ Covers all 7 initial Chakras &amp; ruling Devis</li>
+                <li>✓ Includes chakra charts &amp; center Beej mantras</li>
+                <li>✓ 3,000+ words concise reference guide</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0 space-y-2.5">
+            <button onclick="openBookModal('chakra')" class="w-full py-3 rounded-xl bg-mist text-burgundyDark font-semibold text-xs hover:bg-burgundy/15 transition-colors min-h-[44px] cursor-pointer">
+              Read Excerpt &amp; Book Details
+            </button>
+            <a href="https://www.amazon.in/dp/B0CPFRTGQC" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center w-full py-3 rounded-xl bg-burgundy text-gold font-bold text-sm hover:bg-burgundyDark transition-colors min-h-[46px]">
+              Buy on Amazon India ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- BOOK 2: Towards Kali — A Sadhana Guide (Razorpay) -->
+        <article class="editorial-card bg-white rounded-3xl overflow-hidden border border-burgundy/15 flex flex-col justify-between">
+          <div>
+            <div class="bg-burgundyDark p-6 text-center border-b-4 border-gold">
+              <span class="inline-block px-3 py-1 rounded-full bg-gold text-burgundyDark text-[11px] font-bold uppercase tracking-wider mb-3">
+                Digital PDF Handbook
+              </span>
+              <div class="w-16 h-16 mx-auto rounded-full bg-burgundy border-2 border-gold flex items-center justify-center mb-3">
+                <span class="font-hindi text-2xl text-gold font-bold">काली</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-white">Towards Kali</h3>
+              <p class="text-xs text-mist/90 mt-1">A Step-by-Step Sadhana Guide</p>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <div class="flex items-baseline justify-between border-b border-mist pb-3">
+                <span class="text-xs font-semibold uppercase tracking-wider text-burgundy/75">Instant PDF Download</span>
+                <span class="font-serif text-2xl font-bold text-burgundy">₹99.00</span>
+              </div>
+
+              <p class="text-burgundyDark/85 text-sm leading-relaxed">
+                A step-by-step handbook designed to guide sincere seekers through the foundational Maa Kali Sadhana process with clarity, discipline, and spiritual reverence.
+              </p>
+
+              <ul class="text-xs text-burgundyDark/80 space-y-1.5 bg-cream p-3.5 rounded-xl border border-mist">
+                <li>✓ Step-by-step instructions for Kali Sadhana</li>
+                <li>✓ Sacred preparation &amp; daily discipline rules</li>
+                <li>✓ Beginner-friendly informational handbook</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0 space-y-2.5">
+            <button onclick="openBookModal('kali')" class="w-full py-3 rounded-xl bg-mist text-burgundyDark font-semibold text-xs hover:bg-burgundy/15 transition-colors min-h-[44px] cursor-pointer">
+              Look Inside (Contents &amp; Info)
+            </button>
+            <a href="https://pages.razorpay.com/stores/st_TCpLYCdRe0hh01" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center w-full py-3 rounded-xl bg-gold text-burgundyDark font-bold text-sm hover:bg-goldHover transition-colors min-h-[46px]">
+              Get Instant PDF • ₹99 ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- BOOK 3: Towards Tara — A Sadhana Guide (Razorpay) -->
+        <article class="editorial-card bg-white rounded-3xl overflow-hidden border border-burgundy/15 flex flex-col justify-between">
+          <div>
+            <div class="bg-burgundy p-6 text-center border-b-4 border-gold">
+              <span class="inline-block px-3 py-1 rounded-full bg-gold text-burgundyDark text-[11px] font-bold uppercase tracking-wider mb-3">
+                Digital PDF Handbook
+              </span>
+              <div class="w-16 h-16 mx-auto rounded-full bg-burgundyDark border-2 border-gold flex items-center justify-center mb-3">
+                <span class="font-hindi text-2xl text-gold font-bold">तारा</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-white">Towards Tara</h3>
+              <p class="text-xs text-mist/90 mt-1">A Step-by-Step Sadhana Guide</p>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <div class="flex items-baseline justify-between border-b border-mist pb-3">
+                <span class="text-xs font-semibold uppercase tracking-wider text-burgundy/75">Instant PDF Download</span>
+                <span class="font-serif text-2xl font-bold text-burgundy">₹99.00</span>
+              </div>
+
+              <p class="text-burgundyDark/85 text-sm leading-relaxed">
+                A step-by-step handbook crafted for Maa Tara Sadhana—helping practitioners establish a grounded, focused daily connection with the guiding Mahavidya.
+              </p>
+
+              <ul class="text-xs text-burgundyDark/80 space-y-1.5 bg-cream p-3.5 rounded-xl border border-mist">
+                <li>✓ Step-by-step instructions for Tara Sadhana</li>
+                <li>✓ Structured daily ritual &amp; mindset preparation</li>
+                <li>✓ Instant access via official Razorpay store</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-6 pt-0 space-y-2.5">
+            <button onclick="openBookModal('tara')" class="w-full py-3 rounded-xl bg-mist text-burgundyDark font-semibold text-xs hover:bg-burgundy/15 transition-colors min-h-[44px] cursor-pointer">
+              Look Inside (Contents &amp; Info)
+            </button>
+            <a href="https://pages.razorpay.com/stores/st_TCpLYCdRe0hh01" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center w-full py-3 rounded-xl bg-gold text-burgundyDark font-bold text-sm hover:bg-goldHover transition-colors min-h-[46px]">
+              Get Instant PDF • ₹99 ↗
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. COURSES & MENTORSHIP (#3A0F34) ==================== -->
+  <section id="courses" class="bg-burgundy text-mist py-14 sm:py-20 border-b border-mist/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10 sm:mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-gold text-burgundyDark text-xs font-bold uppercase tracking-wider mb-3">
+          Learn With Pranjal
+        </span>
+        <h2 class="section-title font-serif font-bold text-white">
+          Tarot Learning &amp; Sacred Sadhana Courses
+        </h2>
+        <p class="text-mist/90 text-sm sm:text-base mt-2.5 leading-relaxed">
+          Beyond videos and books, Pranjal mentors students who want to learn intuitive Tarot reading from scratch and build a disciplined spiritual practice.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 sm:gap-8">
+        
+        <!-- Course 1: Learn Tarot -->
+        <div class="rounded-3xl bg-burgundyDark border border-gold/35 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-bold">
+                Mentorship Program
+              </span>
+              <span class="text-xs text-mist/80">Live Interactive Batches</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-3">
+              Intuitive Tarot Reading Mastery
+            </h3>
+
+            <p class="text-mist/90 text-sm leading-relaxed mb-5">
+              Learn how to read Tarot beyond rote book definitions—combining traditional card symbolism, intuitive channeling, energy protection, and ethical client reading skills.
+            </p>
+
+            <div class="space-y-2.5 text-xs sm:text-sm text-mist border-t border-mist/15 pt-5 mb-6">
+              <p><strong class="text-gold">Module 1:</strong> Major &amp; Minor Arcana Archetypes + Elemental Energy</p>
+              <p><strong class="text-gold">Module 2:</strong> Intuitive Channeling, Grounding &amp; Space Cleansing</p>
+              <p><strong class="text-gold">Module 3:</strong> Custom Spreads for Career, Karma &amp; Relationships</p>
+              <p><strong class="text-gold">Module 4:</strong> Live Practice Readings &amp; Ethical Reader Boundaries</p>
+            </div>
+          </div>
+
+          <button onclick="openCourseModal('Intuitive Tarot Reading Mastery')" class="w-full py-3.5 rounded-full bg-gold text-burgundyDark font-bold text-sm hover:bg-goldHover transition-colors min-h-[48px] cursor-pointer">
+            Request Syllabus &amp; Next Batch Dates
+          </button>
+        </div>
+
+        <!-- Course 2: Devi Sadhana Foundations -->
+        <div class="rounded-3xl bg-burgundyDark border border-mist/20 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-mist/15 border border-mist/30 text-mist text-xs font-bold">
+                Guided Foundation
+              </span>
+              <span class="text-xs text-mist/80">Beginner Friendly</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-3">
+              Devi Sadhana &amp; Chakra Alignment Workshop
+            </h3>
+
+            <p class="text-mist/90 text-sm leading-relaxed mb-5">
+              A grounded introduction to Shakta philosophy, understanding the seven Chakras, mantra discipline, and how to begin a safe, respectful daily Sadhana at home.
+            </p>
+
+            <div class="space-y-2.5 text-xs sm:text-sm text-mist border-t border-mist/15 pt-5 mb-6">
+              <p><strong class="text-gold">Module 1:</strong> Understanding Shakti, Mahavidyas &amp; Forgotten Goddesses</p>
+              <p><strong class="text-gold">Module 2:</strong> Seven Chakras, Ruling Devis &amp; Beej Mantras</p>
+              <p><strong class="text-gold">Module 3:</strong> Setting Up Your Home Altar, Diya &amp; Sankalpa</p>
+              <p><strong class="text-gold">Module 4:</strong> Consistency, Do’s &amp; Don’ts of Daily Sadhana</p>
+            </div>
+          </div>
+
+          <button onclick="openCourseModal('Devi Sadhana & Chakra Alignment Workshop')" class="w-full py-3.5 rounded-full bg-transparent border-2 border-gold text-gold font-bold text-sm hover:bg-gold hover:text-burgundyDark transition-colors min-h-[48px] cursor-pointer">
+            Join Workshop Waitlist
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. CONSULTATIONS & LIVE SESSION BOOKING (#FAF8F5) ==================== -->
+  <section id="consultations" class="bg-cream py-14 sm:py-20 border-b border-burgundy/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Authentic Welcome Header -->
+      <div class="max-w-3xl mx-auto text-center space-y-3 mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-burgundy text-gold text-xs font-bold uppercase tracking-wider">
+          Personal Guidance
+        </span>
+        <h2 class="section-title font-serif font-bold text-burgundy">
+          Book Your Session! Welcome, Star ✨
+        </h2>
+        <p class="text-burgundyDark/85 text-sm sm:text-base leading-relaxed">
+          You’re about to book your LIVE session with me — a space created just for you. In these sessions, your <strong>questions are unlimited</strong>, and I’ll be offering you personal guidance, remedies, and insights to support your journey.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left Column: Service Cards -->
+        <div class="lg:col-span-6 space-y-6">
+          
+          <!-- Service 1: 45-Minutes LIVE Session -->
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-burgundy shadow-md">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-burgundy text-gold text-xs font-bold">
+                💫 45-Minutes LIVE Session
+              </span>
+              <div class="text-right">
+                <span class="font-serif text-3xl font-bold text-burgundy">₹3,000</span>
+                <span class="block text-xs font-semibold text-burgundyDark/75">₹500 Advance to Lock Slot</span>
+              </div>
+            </div>
+
+            <p class="text-burgundyDark/85 text-sm leading-relaxed mb-5">
+              For deep divers and old souls who wish to explore multiple areas in detail. This session allows us to journey through your energy layers — uncovering past patterns, karmic blocks, soul lessons, and upcoming shifts with both <strong>tarot and intuitive channeling</strong>.
+            </p>
+
+            <div class="bg-cream rounded-2xl p-4 border border-mist space-y-2 text-xs sm:text-sm text-burgundyDark mb-5">
+              <p>✦ <strong>Unlimited Questions</strong> during your 45-minute session</p>
+              <p>✦ <strong>Personal Remedies &amp; Insights</strong> tailored to your energy</p>
+              <p>✦ <strong>WhatsApp Slot Alignment:</strong> Share your preferred date &amp; time; Pranjal will personally connect on WhatsApp to finalize your slot ✨</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2 border-t border-mist">
+              <span class="text-xs font-semibold text-burgundy">Pay ₹500 advance to reserve slot</span>
+              <a href="https://tally.so/r/mJbRlr" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-3 rounded-full bg-burgundy text-gold font-bold text-xs sm:text-sm hover:bg-burgundyDark transition-colors min-h-[44px]">
+                Direct Tally Booking Link ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Service 2: PDF / Palm Reading -->
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-burgundy/20">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-mist text-burgundyDark text-xs font-bold">
+                📜 Written Report
+              </span>
+              <span class="text-xs font-semibold text-burgundy">No Live Call Needed</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-burgundy mb-2">PDF / Palm Reading</h3>
+            <p class="text-burgundyDark/85 text-sm leading-relaxed mb-4">
+              Share clear palm photographs and your core questions to receive a structured, personalized written PDF analysis with remedies you can revisit anytime.
+            </p>
+            <a href="https://tally.so/r/31zK9g" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full sm:w-auto px-5 py-3 rounded-full bg-mist text-burgundyDark font-bold text-xs sm:text-sm hover:bg-burgundy hover:text-gold transition-colors min-h-[44px]">
+              Book PDF / Palm Reading ↗
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Interactive Quick Slot & Service Request Form -->
+        <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-burgundy/20 shadow-md">
+          <div id="bookingFormWrapper">
+            <span class="text-xs font-bold uppercase tracking-wider text-burgundy block">Quick Slot Request</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-burgundyDark mt-1">
+              Reserve Your Sacred Space
+            </h3>
+            <p class="text-xs sm:text-sm text-burgundyDark/80 mt-1.5 leading-relaxed">
+              The date &amp; time you share here helps Pranjal understand your preference before connecting with you on WhatsApp.
+            </p>
+
+            <form onsubmit="submitSessionForm(event)" class="mt-6 space-y-4">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-burgundyDark mb-2">Select Service *</label>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <label class="cursor-pointer">
+                    <input type="radio" name="serviceChoice" value="45-Minutes LIVE Session (₹3,000 • ₹500 Advance)" checked onchange="toggleDateFields(true)" class="peer sr-only" />
+                    <div class="p-3.5 rounded-2xl bg-cream border-2 border-mist peer-checked:border-burgundy peer-checked:bg-burgundy peer-checked:text-white transition-all">
+                      <span class="block text-xs sm:text-sm font-bold">💫 45-Min LIVE Session</span>
+                      <span class="block text-[11px] opacity-85 mt-0.5">₹3,000 (₹500 Advance)</span>
+                    </div>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="serviceChoice" value="PDF / Palm Reading Report" onchange="toggleDateFields(false)" class="peer sr-only" />
+                    <div class="p-3.5 rounded-2xl bg-cream border-2 border-mist peer-checked:border-burgundy peer-checked:bg-burgundy peer-checked:text-white transition-all">
+                      <span class="block text-xs sm:text-sm font-bold">📜 PDF / Palm Reading</span>
+                      <span class="block text-[11px] opacity-85 mt-0.5">Written Report</span>
+                    </div>
+                  </label>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="userName" class="block text-xs font-semibold text-burgundyDark mb-1.5">Your Name *</label>
+                  <input id="userName" type="text" required placeholder="Enter your full name" class="w-full px-4 py-3 rounded-xl bg-cream border border-burgundy/25 text-sm text-burgundyDark focus:outline-none focus:border-burgundy min-h-[44px]" />
+                </div>
+                <div>
+                  <label for="userWhatsapp" class="block text-xs font-semibold text-burgundyDark mb-1.5">WhatsApp Number *</label>
+                  <input id="userWhatsapp" type="tel" required placeholder="+91 98XXX XXXXX" class="w-full px-4 py-3 rounded-xl bg-cream border border-burgundy/25 text-sm text-burgundyDark focus:outline-none focus:border-burgundy min-h-[44px]" />
+                </div>
+              </div>
+
+              <div id="dateTimeFields" class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="userDate" class="block text-xs font-semibold text-burgundyDark mb-1.5">Preferred Date</label>
+                  <input id="userDate" type="date" class="w-full px-4 py-3 rounded-xl bg-cream border border-burgundy/25 text-sm text-burgundyDark focus:outline-none focus:border-burgundy min-h-[44px]" />
+                </div>
+                <div>
+                  <label for="userTime" class="block text-xs font-semibold text-burgundyDark mb-1.5">Preferred Time</label>
+                  <select id="userTime" class="w-full px-4 py-3 rounded-xl bg-cream border border-burgundy/25 text-sm text-burgundyDark focus:outline-none focus:border-burgundy min-h-[44px]">
+                    <option value="Afternoon (12:00 PM – 4:00 PM IST)">Afternoon (12 PM – 4 PM IST)</option>
+                    <option value="Evening (5:00 PM – 8:30 PM IST)">Evening (5 PM – 8:30 PM IST)</option>
+                    <option value="Flexible — Coordinate on WhatsApp">Flexible — Align on WhatsApp</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="userTopic" class="block text-xs font-semibold text-burgundyDark mb-1.5">Your Questions or Focus Areas (Optional)</label>
+                <textarea id="userTopic" rows="3" placeholder="Share what you would like guidance on (your questions are unlimited in the live session)..." class="w-full px-4 py-3 rounded-xl bg-cream border border-burgundy/25 text-sm text-burgundyDark focus:outline-none focus:border-burgundy"></textarea>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-mist/65 border border-burgundy/15 text-xs text-burgundyDark leading-relaxed">
+                <strong>Advance Booking Note:</strong> Please complete the payment of <strong>₹500 (as an advance)</strong> for booking the slot. Pranjal will personally connect with you on WhatsApp to finalize the session slot. ✨
+              </div>
+
+              <button type="submit" class="w-full py-3.5 rounded-full bg-gold text-burgundyDark font-bold text-sm hover:bg-goldHover transition-colors min-h-[48px] shadow-md cursor-pointer">
+                Prepare Slot Request &amp; Proceed to ₹500 Advance
+              </button>
+            </form>
+          </div>
+
+          <!-- Confirmation State -->
+          <div id="bookingConfirmation" class="hidden text-center py-6 space-y-4">
+            <div class="w-14 h-14 mx-auto rounded-full bg-burgundy text-gold flex items-center justify-center text-2xl font-bold">
+              ✨
+            </div>
+            <h3 class="font-serif text-3xl font-bold text-burgundy">Your Slot Request is Ready, Star!</h3>
+            <p id="confirmationMessage" class="text-sm text-burgundyDark/85 leading-relaxed"></p>
+            <div class="p-4 rounded-2xl bg-cream border border-burgundy/20 text-left text-xs text-burgundyDark space-y-1.5">
+              <p><strong>Final Step:</strong> Complete your ₹500 advance on the official booking page, and Pranjal will message your WhatsApp number to confirm your aligned slot.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <a id="officialTallyRedirect" href="https://tally.so/r/mJbRlr" target="_blank" rel="noopener noreferrer" class="flex-1 py-3.5 px-5 rounded-full bg-burgundy text-gold font-bold text-xs sm:text-sm text-center hover:bg-burgundyDark transition-colors min-h-[46px] flex items-center justify-center">
+                Complete ₹500 Advance on Official Form ↗
+              </a>
+              <button onclick="resetSessionForm()" class="py-3 px-5 rounded-full bg-mist text-burgundyDark font-semibold text-xs hover:bg-burgundy/15 min-h-[46px] cursor-pointer">
+                Edit Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. ABOUT PRANJAL KATOCH (#DDE3E8) ==================== -->
+  <section id="about" class="bg-mist py-14 sm:py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl p-6 sm:p-10 lg:p-12 border border-burgundy/15 shadow-sm">
+        <div class="grid md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-5">
+            <div class="rounded-2xl bg-burgundy text-mist p-6 sm:p-8 text-center space-y-4 border-b-4 border-gold">
+              <div class="w-20 h-20 mx-auto rounded-full bg-burgundyDark border-2 border-gold flex items-center justify-center">
+                <span class="font-serif italic text-3xl font-bold text-gold">PK</span>
+              </div>
+              <div>
+                <h3 class="font-serif text-2xl font-bold text-white">Pranjal Katoch</h3>
+                <p class="text-xs text-gold uppercase tracking-widest mt-1">The Light Lamp</p>
+              </div>
+              <p class="text-xs text-mist/90 leading-relaxed border-t border-mist/15 pt-4">
+                Devi Sadhak • Occultist • Yoga • Tarot Reader • Author • Kolka Artist
+              </p>
+            </div>
+          </div>
+
+          <div class="md:col-span-7 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-burgundy text-gold text-xs font-bold uppercase tracking-wider">
+              About the Creator
+            </span>
+            <h2 class="section-title font-serif font-bold text-burgundy">
+              “Not a Guru or Saint—Just a Seeker Exploring Our Roots”
+            </h2>
+            <p class="text-burgundyDark/85 text-sm sm:text-base leading-relaxed">
+              India is not just a country, but a living treasury of thousands of years of spiritual traditions, esoteric Tantra, folk deities, and forgotten goddesses that remain largely unknown today.
+            </p>
+            <p class="text-burgundyDark/85 text-sm sm:text-base leading-relaxed">
+              Through <strong>The Light Lamp</strong> on YouTube and Instagram, Pranjal Katoch shares well-researched stories of Sanatan Dharma, Mahavidyas, and ancient temples alongside her personal practice in Devi Sadhana, Yoga, traditional <em>Kolka</em> forehead artistry, and Tarot guidance.
+            </p>
+            <div class="pt-2 flex flex-wrap gap-3">
+              <a href="https://www.youtube.com/@TheLightLamp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-burgundy text-gold font-bold text-xs hover:bg-burgundyDark transition-colors min-h-[42px]">
+                YouTube (@TheLightLamp) ↗
+              </a>
+              <a href="https://www.instagram.com/the_light_lamp_/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-mist text-burgundyDark font-bold text-xs hover:bg-burgundy/15 transition-colors min-h-[42px]">
+                Instagram (@the_light_lamp_) ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER (#3A0F34) ==================== -->
+  <footer class="bg-burgundy text-mist pt-12 pb-10 border-t border-gold/30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-mist/15">
+        <div class="space-y-2.5">
+          <span class="font-serif text-2xl font-bold text-white block">The Light Lamp</span>
+          <p class="text-xs text-mist/85 leading-relaxed">
+            By Pranjal Katoch. Exploring India’s forgotten goddesses, Mahavidyas, Sadhana guides, Tarot courses, and 1-on-1 consultations.
+          </p>
+        </div>
+
+        <div class="space-y-2 text-xs">
+          <span class="text-gold font-bold uppercase tracking-wider block mb-2">Social Channels</span>
+          <a href="https://www.youtube.com/@TheLightLamp" target="_blank" rel="noopener noreferrer" class="block py-1 hover:text-gold">YouTube (@TheLightLamp) ↗</a>
+          <a href="https://www.instagram.com/the_light_lamp_/" target="_blank" rel="noopener noreferrer" class="block py-1 hover:text-gold">Instagram (@the_light_lamp_) ↗</a>
+        </div>
+
+        <div class="space-y-2 text-xs">
+          <span class="text-gold font-bold uppercase tracking-wider block mb-2">Books &amp; Guides</span>
+          <a href="https://www.amazon.in/dp/B0CPFRTGQC" target="_blank" rel="noopener noreferrer" class="block py-1 hover:text-gold">Chakra: A Pocket Guide (Amazon) ↗</a>
+          <a href="https://pages.razorpay.com/stores/st_TCpLYCdRe0hh01" target="_blank" rel="noopener noreferrer" class="block py-1 hover:text-gold">Towards Kali Sadhana Guide (₹99) ↗</a>
+          <a href="https://pages.razorpay.com/stores/st_TCpLYCdRe0hh01" target="_blank" rel="noopener noreferrer" class="block py-1 hover:text-gold">Towards Tara Sadhana Guide (₹99) ↗</a>
+        </div>
+
+        <div class="space-y-2 text-xs">
+          <span class="text-gold font-bold uppercase tracking-wider block mb-2">Sessions &amp; Courses</span>
+          <a href="https://tally.so/r/mJbRlr" target="_blank" rel="noopener noreferrer" class="block py-1 hover:text-gold">Book 45-Min LIVE Session ↗</a>
+          <a href="https://tally.so/r/31zK9g" target="_blank" rel="noopener noreferrer" class="block py-1 hover:text-gold">Book PDF / Palm Reading ↗</a>
+          <button onclick="openCourseModal('Tarot & Sadhana Courses')" class="block py-1 text-left hover:text-gold cursor-pointer">Course &amp; Brand Inquiries</button>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-mist/75">
+        <p>© 2026 The Light Lamp • Pranjal Katoch. All Rights Reserved.</p>
+        <p class="text-center sm:text-right">
+          Disclaimer: Sadhana handbooks and Tarot/Palm readings are offered for spiritual guidance and educational purposes only.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL 1: BOOK PREVIEW MODAL ==================== -->
+  <div id="bookModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 relative my-8 border-2 border-burgundy shadow-2xl">
+      <button onclick="closeModal('bookModal')" aria-label="Close modal" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-mist text-burgundyDark font-bold flex items-center justify-center hover:bg-burgundy hover:text-gold cursor-pointer">
+        ✕
+      </button>
+      <span id="modalBookTag" class="inline-block px-3 py-1 rounded-full bg-burgundy text-gold text-[11px] font-bold uppercase tracking-wider"></span>
+      <h3 id="modalBookTitle" class="font-serif text-2xl sm:text-3xl font-bold text-burgundy mt-2"></h3>
+      <p id="modalBookAuthor" class="text-xs font-semibold text-burgundyDark/75 mt-0.5"></p>
+
+      <div id="modalBookContent" class="mt-4 p-4 sm:p-5 rounded-2xl bg-cream border border-mist text-sm text-burgundyDark space-y-3 leading-relaxed"></div>
+
+      <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <span id="modalBookPrice" class="font-serif text-2xl font-bold text-burgundy"></span>
+        <a id="modalBookLink" href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-3 rounded-full bg-gold text-burgundyDark font-bold text-sm text-center hover:bg-goldHover transition-colors min-h-[44px] flex items-center justify-center">
+          Get Copy ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 2: COURSE & MENTORSHIP INQUIRY MODAL ==================== -->
+  <div id="courseModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 relative my-8 border-2 border-burgundy shadow-2xl">
+      <button onclick="closeModal('courseModal')" aria-label="Close modal" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-mist text-burgundyDark font-bold flex items-center justify-center hover:bg-burgundy hover:text-gold cursor-pointer">
+        ✕
+      </button>
+      <span class="inline-block px-3 py-1 rounded-full bg-burgundy text-gold text-[11px] font-bold uppercase tracking-wider">
+        Learning &amp; Mentorship
+      </span>
+      <h3 id="modalCourseTitle" class="font-serif text-2xl font-bold text-burgundy mt-2">
+        Join Next Batch
+      </h3>
+      <p class="text-xs text-burgundyDark/80 mt-1 leading-relaxed">
+        Share your details below to receive the upcoming batch schedule, fee details, and syllabus on WhatsApp.
+      </p>
+
+      <form onsubmit="submitCourseForm(event)" class="mt-5 space-y-3.5">
+        <input type="text" required placeholder="Your Full Name *" class="w-full px-4 py-3 rounded-xl bg-cream border border-burgundy/25 text-sm text-burgundyDark focus:outline-none focus:border-burgundy min-h-[44px]" />
+        <input type="tel" required placeholder="WhatsApp Number (+91...) *" class="w-full px-4 py-3 rounded-xl bg-cream border border-burgundy/25 text-sm text-burgundyDark focus:outline-none focus:border-burgundy min-h-[44px]" />
+        <select class="w-full px-4 py-3 rounded-xl bg-cream border border-burgundy/25 text-sm text-burgundyDark focus:outline-none focus:border-burgundy min-h-[44px]">
+          <option value="Beginner">Experience Level: Complete Beginner</option>
+          <option value="Intermediate">Experience Level: Basic Knowledge</option>
+        </select>
+        <button type="submit" id="courseSubmitBtn" class="w-full py-3.5 rounded-full bg-burgundy text-gold font-bold text-sm hover:bg-burgundyDark transition-colors min-h-[46px] cursor-pointer">
+          Request Syllabus on WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // Mobile Hamburger Menu Logic
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function toggleMobileDrawer() {
+      const isHidden = mobileDrawer.classList.contains('hidden');
+      mobileDrawer.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden', !isHidden);
+      menuIconClose.classList.toggle('hidden', isHidden);
+      mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+    }
+
+    function closeMobileDrawer() {
+      mobileDrawer.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMobileDrawer);
+
+    // Featured YouTube Videos Data
+    const youtubeVideos = [
+      {
+        category: 'goddesses',
+        badge: 'Forgotten Goddesses • 25:16',
+        views: '12K+ Views',
+        hindiTitle: 'क्या लज्जा गौरी कामुकता की देवी हैं? लज्जा गौरी कौन हैं?',
+        englishTitle: 'Forgotten Goddess: Who is Lajja Gauri? Sacred Symbolism & History',
+        desc: 'A deep-dive exploration into ancient Indian iconography and the true spiritual meaning behind Lajja Gauri—a revered fertility and abundance deity.',
+        url: 'https://www.youtube.com/@TheLightLamp'
+      },
+      {
+        category: 'goddesses',
+        badge: 'Forgotten Goddesses Series • 11:37',
+        views: '1.6K+ Views',
+        hindiTitle: 'तंत्र की सबसे गुप्त देवी || Kubjika',
+        englishTitle: 'Kubjika — Tantra’s Most Secret & Esoteric Goddess',
+        desc: 'Uncovering the coiled primordial Shakti of Tantric lineages, her sacred symbolism, and why Kubjika remained veiled in ancient scriptures.',
+        url: 'https://www.youtube.com/@TheLightLamp'
+      },
+      {
+        category: 'karma',
+        badge: 'Tantra & Karma • 2-Part Series',
+        views: '10:02 • Deep Dive',
+        hindiTitle: 'Rinanubandhan || ऋणानुबंध || How Does Karma Work?',
+        englishTitle: 'Understanding Physical Karma, Energetic Bonds & Soul Memory',
+        desc: 'How physical connections, lineage, and Rinanubandhan shape energetic attachments—and how conscious awareness helps release karmic blocks.',
+        url: 'https://www.youtube.com/@TheLightLamp'
+      },
+      {
+        category: 'sadhana',
+        badge: 'Mahavidyas & Shakta Lore',
+        views: 'Channel Series',
+        hindiTitle: 'दस महाविद्या, काली और तारा साधना रहस्य',
+        englishTitle: 'Dasha Mahavidyas, Maa Kali & Maa Tara Foundations',
+        desc: 'Exploring the wisdom forms of Adi Shakti, temple mysteries, and foundational principles for sincere Devi Sadhaks.',
+        url: 'https://www.youtube.com/@TheLightLamp'
+      }
+    ];
+
+    function renderVideos(category = 'all') {
+      const grid = document.getElementById('youtubeVideosGrid');
+      const items = category === 'all' ? youtubeVideos : youtubeVideos.filter(v => v.category === category);
+
+      grid.innerHTML = items.map(v => `
+        <article class="editorial-card bg-white rounded-3xl overflow-hidden border border-burgundy/15 flex flex-col justify-between">
+          <div>
+            <!-- Editorial Video Thumbnail Header (Zero Clipping) -->
+            <div class="bg-burgundy p-5 sm:p-6 border-b-4 border-gold flex flex-col justify-between min-h-[155px]">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-3 py-1 rounded-full bg-gold text-burgundyDark text-[11px] font-bold">
+                  ${v.badge}
+                </span>
+                <span class="text-xs font-semibold text-mist/90">${v.views}</span>
+              </div>
+              <p class="font-hindi text-base sm:text-lg font-bold text-white mt-4 leading-snug">
+                ${v.hindiTitle}
+              </p>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-2.5">
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-burgundy leading-snug">
+                ${v.englishTitle}
+              </h3>
+              <p class="text-burgundyDark/80 text-sm leading-relaxed">
+                ${v.desc}
+              </p>
+            </div>
+          </div>
+
+          <div class="px-5 sm:px-6 pb-5 sm:pb-6">
+            <a href="${v.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-5 py-2.5 rounded-full bg-burgundy text-gold font-bold text-xs hover:bg-burgundyDark transition-colors min-h-[42px]">
+              <span>▶</span> Watch on YouTube (@TheLightLamp) ↗
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterVideos(cat) {
+      document.querySelectorAll('.video-tab').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = 'video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-burgundy text-gold min-h-[42px] cursor-pointer';
+        } else {
+          btn.className = 'video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-mist text-burgundyDark hover:bg-burgundy/10 min-h-[42px] cursor-pointer';
+        }
+      });
+      renderVideos(cat);
+    }
+
+    renderVideos('all');
+
+    // Book Preview Modal Content
+    const booksData = {
+      chakra: {
+        tag: 'Amazon Kindle Edition • 27 Pages',
+        title: 'Chakra: A Pocket Guide',
+        author: 'By Pranjal Katoch (Author) • 4.7★ Rating',
+        price: '₹89 (₹0 Kindle Unlimited)',
+        link: 'https://www.amazon.in/dp/B0CPFRTGQC',
+        cta: 'Open on Amazon India ↗',
+        content: `
+          <p class="italic font-medium text-burgundy">“Every Chakra leads to liberation with the right type of Sadhana, hence 112 ways of liberation. But the outer two can never be touched without complete devotion.”</p>
+          <p>A concise 3,000+ word book summarizing all seven initial Chakras with visual charts, ruling goddesses, elemental associations, core strengths, and center mantras denoted in the very center of every chakra diagram.</p>
+        `
+      },
+      kali: {
+        tag: 'Razorpay Digital Store • Sadhana Guide',
+        title: 'Towards Kali — A Sadhana Guide',
+        author: 'By Pranjal Katoch • Step-by-Step PDF',
+        price: '₹99.00',
+        link: 'https://pages.razorpay.com/stores/st_TCpLYCdRe0hh01',
+        cta: 'Buy on Razorpay Store ↗',
+        content: `
+          <p><strong>Overview:</strong> The Kali Sadhana Guide is a step-by-step handbook designed to introduce sincere seekers to the foundational Kali Sadhana process.</p>
+          <ul class="list-disc pl-5 space-y-1 text-xs">
+            <li>Step-by-step daily instructions for Maa Kali Sadhana</li>
+            <li>Sacred preparation, posture, and mental discipline</li>
+            <li>Intended for informational and spiritual guidance purposes</li>
+          </ul>
+        `
+      },
+      tara: {
+        tag: 'Razorpay Digital Store • Sadhana Guide',
+        title: 'Towards Tara — A Sadhana Guide',
+        author: 'By Pranjal Katoch • Step-by-Step PDF',
+        price: '₹99.00',
+        link: 'https://pages.razorpay.com/stores/st_TCpLYCdRe0hh01',
+        cta: 'Buy on Razorpay Store ↗',
+        content: `
+          <p><strong>Overview:</strong> The Tara Sadhana Guide is a step-by-step handbook crafted to guide devotees through the Maa Tara Sadhana process with clarity and devotion.</p>
+          <ul class="list-disc pl-5 space-y-1 text-xs">
+            <li>Step-by-step daily structure for Maa Tara Sadhana</li>
+            <li>Sacred rules, preparation, and focused invocation</li>
+            <li>Instant digital PDF access via Razorpay</li>
+          </ul>
+        `
+      }
+    };
+
+    function openBookModal(key) {
+      const b = booksData[key];
+      document.getElementById('modalBookTag').textContent = b.tag;
+      document.getElementById('modalBookTitle').textContent = b.title;
+      document.getElementById('modalBookAuthor').textContent = b.author;
+      document.getElementById('modalBookContent').innerHTML = b.content;
+      document.getElementById('modalBookPrice').textContent = b.price;
+      const link = document.getElementById('modalBookLink');
+      link.href = b.link;
+      link.textContent = b.cta;
+      document.getElementById('bookModal').classList.remove('hidden');
+    }
+
+    // Course Inquiry Modal
+    function openCourseModal(courseName) {
+      document.getElementById('modalCourseTitle').textContent = courseName;
+      document.getElementById('courseModal').classList.remove('hidden');
+    }
+
+    function submitCourseForm(e) {
+      e.preventDefault();
+      const btn = document.getElementById('courseSubmitBtn');
+      btn.textContent = 'Syllabus Request Saved ✓';
+      setTimeout(() => {
+        closeModal('courseModal');
+        btn.textContent = 'Request Syllabus on WhatsApp';
+        e.target.reset();
+      }, 1100);
+    }
+
+    // Consultation Booking Form Logic
+    function toggleDateFields(isLive) {
+      const fields = document.getElementById('dateTimeFields');
+      fields.classList.toggle('hidden', !isLive);
+    }
+
+    function submitSessionForm(e) {
+      e.preventDefault();
+      const name = document.getElementById('userName').value.trim();
+      const whatsapp = document.getElementById('userWhatsapp').value.trim();
+      const service = document.querySelector('input[name="serviceChoice"]:checked').value;
+      const date = document.getElementById('userDate').value || 'Flexible';
+      const time = document.getElementById('userTime').value;
+
+      const isLive = service.includes('LIVE');
+      const redirectUrl = isLive ? 'https://tally.so/r/mJbRlr' : 'https://tally.so/r/31zK9g';
+      const redirectText = isLive
+        ? 'Complete ₹500 Advance on Official Form ↗'
+        : 'Continue to PDF / Palm Reading Form ↗';
+
+      document.getElementById('confirmationMessage').innerHTML = isLive
+        ? `Thank you, <strong>${name}</strong>! Your preference for the <strong>${service}</strong> (${date} • ${time}) has been noted for WhatsApp number <strong>${whatsapp}</strong>.`
+        : `Thank you, <strong>${name}</strong>! Your request for <strong>${service}</strong> has been noted for WhatsApp number <strong>${whatsapp}</strong>.`;
+
+      const linkEl = document.getElementById('officialTallyRedirect');
+      linkEl.href = redirectUrl;
+      linkEl.textContent = redirectText;
+
+      document.getElementById('bookingFormWrapper').classList.add('hidden');
+      document.getElementById('bookingConfirmation').classList.remove('hidden');
+    }
+
+    function resetSessionForm() {
+      document.getElementById('bookingFormWrapper').classList.remove('hidden');
+      document.getElementById('bookingConfirmation').classList.add('hidden');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        ['bookModal', 'courseModal'].forEach(closeModal);
+        closeMobileDrawer();
+      }
+    });
+  </script>
+</body>
+</html>

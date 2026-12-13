@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Light Lamp — Website Design Demos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #F8F4E7;
+      color: #2B1418;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #722F37;
+      color: #F8F4E7;
+      padding: 2.5rem 1.25rem;
+      text-align: center;
+      border-bottom: 4px solid #D7A7B1;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(215, 167, 177, 0.2);
+      border: 1px solid #D7A7B1;
+      color: #F8F4E7;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+
+    header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      max-width: 560px;
+      margin: 0 auto;
+      font-size: 0.95rem;
+      color: #F3E5E8;
+    }
+
+    main {
+      max-width: 1040px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+      flex: 1;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #E5D9D2;
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 10px 25px rgba(114, 47, 55, 0.07);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px rgba(114, 47, 55, 0.14);
+    }
+
+    .palette-bar {
+      display: flex;
+      height: 10px;
+      width: 100%;
+    }
+
+    .card-body {
+      padding: 1.5rem;
+    }
+
+    .trial-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #722F37;
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    .card h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: #2B1418;
+      margin-bottom: 0.6rem;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: #5A4549;
+      margin-bottom: 1.25rem;
+    }
+
+    .swatches {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+      align-items: center;
+    }
+
+    .swatch {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+    }
+
+    .swatch-label {
+      font-size: 0.78rem;
+      color: #6E585C;
+      margin-left: 0.25rem;
+    }
+
+    .card-footer {
+      padding: 0 1.5rem 1.5rem;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background-color: #722F37;
+      color: #F8F4E7;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #562027;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.85rem;
+      color: #6E585C;
+      border-top: 1px solid #E5D9D2;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="badge">Client Design Presentation</span>
+    <h1>The Light Lamp — Pranjal Katoch</h1>
+    <p>Select any concept below to explore the live interactive website prototype.</p>
+  </header>
+
+  <main>
+    <div class="grid">
+
+      <!-- Trial 1 -->
+      <article class="card">
+        <div>
+          <div class="palette-bar">
+            <span style="flex:1; background:#11100F;"></span>
+            <span style="flex:1; background:#D4A359;"></span>
+            <span style="flex:1; background:#A63429;"></span>
+          </div>
+          <div class="card-body">
+            <span class="trial-tag">Option 01 • Trial 1</span>
+            <h2>The Sanctum Archive</h2>
+            <p>Dark candlelit sanctuary aesthetic with diya-gold accents, Seeking Compass pathfinder, and sacred lore archive.</p>
+            <div class="swatches">
+              <span class="swatch" style="background:#11100F;"></span>
+              <span class="swatch" style="background:#D4A359;"></span>
+              <span class="swatch" style="background:#A63429;"></span>
+              <span class="swatch-label">Obsidian &amp; Diya Gold</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="try1.html" class="btn">Open Trial 1 Demo &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Trial 2 -->
+      <article class="card">
+        <div>
+          <div class="palette-bar">
+            <span style="flex:1; background:#3A0F34;"></span>
+            <span style="flex:1; background:#EAAA00;"></span>
+            <span style="flex:1; background:#DDE3E8;"></span>
+          </div>
+          <div class="card-body">
+            <span class="trial-tag">Option 02 • Trial 2</span>
+            <h2>Royal Plum &amp; Temple Gold</h2>
+            <p>Rich burgundy-purple authority paired with cool mist cream and temple gold highlights for YouTube, books, and courses.</p>
+            <div class="swatches">
+              <span class="swatch" style="background:#3A0F34;"></span>
+              <span class="swatch" style="background:#EAAA00;"></span>
+              <span class="swatch" style="background:#DDE3E8;"></span>
+              <span class="swatch-label">#3A0F34 • #EAAA00 • #DDE3E8</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="try2.html" class="btn">Open Trial 2 Demo &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Trial 3 -->
+      <article class="card">
+        <div>
+          <div class="palette-bar">
+            <span style="flex:1; background:#722F37;"></span>
+            <span style="flex:1; background:#F8F4E7;"></span>
+            <span style="flex:1; background:#D7A7B1;"></span>
+          </div>
+          <div class="card-body">
+            <span class="trial-tag">Option 03 • Trial 3</span>
+            <h2>Wine, Ivory &amp; Dusty Rose</h2>
+            <p>Editorial creator-magazine layout featuring dedicated YouTube, Instagram, Courses, Books, and LIVE Session booking sections.</p>
+            <div class="swatches">
+              <span class="swatch" style="background:#722F37;"></span>
+              <span class="swatch" style="background:#F8F4E7;"></span>
+              <span class="swatch" style="background:#D7A7B1;"></span>
+              <span class="swatch-label">#722F37 • #F8F4E7 • #D7A7B1</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="try3.html" class="btn">Open Trial 3 Demo &rarr;</a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    The Light Lamp • Prototype Showcase &bull; Select a trial above to preview
+  </footer>
+
+</body>
+</html>
